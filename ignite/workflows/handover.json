@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Hands the five Uniswap admin roles from the deployer to governance: v2 Factory feeToSetter, v3 Factory owner, PoolManager owner, and the owners of both position descriptor ProxyAdmins. The first five steps only name the existing contracts: exclude all five and resolve each call target to the chain's deployed address (the v2 Factory, v3 Factory and PoolManager, and the ProxyAdmin of each descriptor proxy, read from its admin slot). Enter the governance address as the new owner on every call. Run it from the current owner of each role.",
+    "description": "Exclude the first five steps: they only name existing contracts and fail validation if left in. Resolve each call target to the chain's deployed contract (v2 Factory, v3 Factory, PoolManager, and each descriptor proxy's ProxyAdmin from its admin slot) and enter the governance address as the new owner on every call. Run as the deployer that holds all five roles after the protocol workflow. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
     "sources": [
         {
             "id": "v2-factory",
@@ -55,27 +55,42 @@
         {
             "id": "v2-factory",
             "kind": "deploy",
-            "contractId": "v2-factory"
+            "contractId": "v2-factory",
+            "args": {
+                "excludeThisStep": "resolve the existing contract instead"
+            }
         },
         {
             "id": "v3-factory",
             "kind": "deploy",
-            "contractId": "v3-factory"
+            "contractId": "v3-factory",
+            "args": {
+                "excludeThisStep": "resolve the existing contract instead"
+            }
         },
         {
             "id": "pool-manager",
             "kind": "deploy",
-            "contractId": "pool-manager"
+            "contractId": "pool-manager",
+            "args": {
+                "excludeThisStep": "resolve the existing contract instead"
+            }
         },
         {
             "id": "v3-position-descriptor-proxy-admin",
             "kind": "deploy",
-            "contractId": "proxy-admin"
+            "contractId": "proxy-admin",
+            "args": {
+                "excludeThisStep": "resolve the existing contract instead"
+            }
         },
         {
             "id": "v4-position-descriptor-proxy-admin",
             "kind": "deploy",
-            "contractId": "proxy-admin"
+            "contractId": "proxy-admin",
+            "args": {
+                "excludeThisStep": "resolve the existing contract instead"
+            }
         },
         {
             "id": "v2-set-fee-to-setter",
