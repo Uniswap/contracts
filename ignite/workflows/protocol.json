@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Full Uniswap protocol (v2, v3, v4, routers, quoters, lenses) on a new chain, built from this repository. Per chain, enter WETH9 (the wrapped native token) on every step that asks for it, the native currency label as bytes32 on both position descriptors, the v3 Factory owner, the PoolManager initial owner, both descriptor proxy owners, and the FeeCollector owner and fee token (or exclude FeeCollector). The v2 Factory and SwapProxy deploy through the CREATE2 factory from their canonical frozen initcode, so the v2 pair init code hash stays canonical; the v2 Factory feeToSetter is fixed in that initcode and moves to governance in the handover workflow. Requires Permit2 and the CREATE2 factory on the chain.",
+    "description": "Full Uniswap protocol (v2, v3, v4, routers, quoters, lenses) built from this repository. Per chain, enter: WETH9 wherever asked; the native currency label as bytes32 on both position descriptors; the v4 PositionManager unsubscribe gas limit; the UniversalRouter spokePool (the Across SpokePool, or the unsupported-protocol step where Across is absent); the deployer as v3 Factory owner, PoolManager initial owner and both descriptor proxy owners (the handover workflow moves these roles to governance); and the FeeCollector owner and fee token, or exclude FeeCollector. The v2 Factory and SwapProxy steps send fixed CREATE2 factory calldata; v2 feeToSetter is 0x2179a60856E37dfeAacA0ab043B931fE224b27B6 and later steps use the resulting v2 Factory address 0xF5c34c3Aa6d922af41f5dd1560FB3D8285aF0929 literally. If code already exists at either address, exclude that step.",
     "sources": [
         {
             "id": "unsupported-protocol",
@@ -554,7 +554,6 @@
                     }
                 },
                 "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
-                "_unsubscribeGasLimit": "300000",
                 "_tokenDescriptor": {
                     "$ref": {
                         "kind": "step",
@@ -718,12 +717,6 @@
                         "$ref": {
                             "kind": "step",
                             "stepId": "v4-position-manager"
-                        }
-                    },
-                    "spokePool": {
-                        "$ref": {
-                            "kind": "step",
-                            "stepId": "unsupported-protocol"
                         }
                     }
                 }
