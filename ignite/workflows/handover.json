@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Exclude the first five steps: they only name existing contracts and fail validation if left in. Resolve each call target to the chain's deployed contract (v2 Factory, v3 Factory, PoolManager, and each descriptor proxy's ProxyAdmin from its admin slot) and enter the governance address as the new owner on every call. Run as the deployer that holds all five roles after the protocol workflow. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
+    "description": "Exclude the first five steps: they only name existing contracts and fail validation if left in. Resolve each call target to the chain's deployed contract (v2 Factory, v3 Factory, PoolManager, and each descriptor proxy's ProxyAdmin from its admin slot) and enter the governance address as the new owner on every call. Sign v2-set-fee-to-setter from 0x2179a60856E37dfeAacA0ab043B931fE224b27B6 (the feeToSetter fixed by the protocol workflow) and the other calls from the deployer entered as their owner. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
     "sources": [
         {
             "id": "v2-factory",
