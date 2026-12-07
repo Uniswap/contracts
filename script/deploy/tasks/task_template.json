@@ -1,5 +1,15 @@
 {
     "protocols": {
+        "unsupported-protocol": {
+            "name": "Unsupported Protocol",
+            "deploy": false,
+            "contracts": {
+                "UnsupportedProtocol": {
+                    "deploy": false,
+                    "address": null
+                }
+            }
+        },
         "permit2": {
             "name": "Permit 2",
             "deploy": false,
@@ -211,6 +221,53 @@
                     },
                     "dependencies": ["weth"]
                 },
+                "PermissionsAdapterFactory": {
+                    "deploy": false,
+                    "address": null,
+                    "lookup": {
+                        "latest": "PermissionsAdapterFactory"
+                    },
+                    "params": {
+                        "poolManager": {
+                            "name": "Pool Manager",
+                            "pointer": "protocols.v4.contracts.PoolManager"
+                        }
+                    }
+                },
+                "PermissionedPositionManager": {
+                    "deploy": false,
+                    "address": null,
+                    "lookup": {
+                        "latest": "PermissionedPositionManager"
+                    },
+                    "params": {
+                        "poolManager": {
+                            "name": "Pool Manager",
+                            "pointer": "protocols.v4.contracts.PoolManager"
+                        },
+                        "permit2": {
+                            "name": "Permit 2 address",
+                            "pointer": "protocols.permit2.contracts.Permit2"
+                        },
+                        "unsubscribeGasLimit": {
+                            "name": "Unsubscribe gas limit",
+                            "type": "uint256"
+                        },
+                        "positionDescriptor": {
+                            "name": "Position Descriptor address",
+                            "pointer": "protocols.v4.contracts.PositionDescriptor"
+                        },
+                        "permissionsAdapterFactory": {
+                            "name": "Permissions Adapter Factory",
+                            "pointer": "protocols.v4.contracts.PermissionsAdapterFactory"
+                        },
+                        "deliveryGasLimit": {
+                            "name": "Delivery gas limit",
+                            "type": "uint256"
+                        }
+                    },
+                    "dependencies": ["weth"]
+                },
                 "V4Quoter": {
                     "deploy": false,
                     "address": null,
@@ -229,6 +286,19 @@
                             "name": "Pool Manager",
                             "pointer": "protocols.v4.contracts.PoolManager"
                         }
+                    }
+                },
+                "ReservesLens": {
+                    "deploy": false,
+                    "address": null,
+                    "params": {
+                        "salt": {
+                            "type": "bytes32",
+                            "value": "0xbe3a44816031cf9fa9b3de006cfe808c702e82029e5fa5325d99a4b177f1414f"
+                        }
+                    },
+                    "lookup": {
+                        "latest": "ReservesLens"
                     }
                 }
             }
@@ -279,6 +349,23 @@
                         },
                         "salt": {
                             "type": "bytes32"
+                        }
+                    }
+                },
+                "PermissionedHooks": {
+                    "deploy": false,
+                    "address": null,
+                    "lookup": {
+                        "latest": "PermissionedHooks"
+                    },
+                    "params": {
+                        "poolManager": {
+                            "name": "Pool Manager",
+                            "pointer": "protocols.v4.contracts.PoolManager"
+                        },
+                        "permissionsAdapterFactory": {
+                            "name": "Permissions Adapter Factory",
+                            "pointer": "protocols.v4.contracts.PermissionsAdapterFactory"
                         }
                     }
                 }
@@ -348,7 +435,8 @@
             }
         },
         "universal-router": {
-            "name": "Universal Router",
+            "name": "Universal Router (Latest)",
+            "tag": "v2.2",
             "deploy": false,
             "contracts": {
                 "UniversalRouter": {
@@ -397,6 +485,85 @@
                         "acrossSpokePool": {
                             "name": "Across Spoke Pool address",
                             "type": "address"
+                        },
+                        "permissionsAdapterFactory": {
+                            "name": "Permissions Adapter Factory",
+                            "pointer": "protocols.v4.contracts.PermissionsAdapterFactory"
+                        }
+                    },
+                    "dependencies": ["weth"],
+                    "lookup": {
+                        "latest": "UniversalRouter"
+                    }
+                }
+            }
+        },
+        "swap-proxy": {
+            "name": "Swap Proxy",
+            "deploy": false,
+            "contracts": {
+                "SwapProxy": {
+                    "deploy": false,
+                    "address": null,
+                    "params": {
+                        "salt": {
+                            "type": "bytes32",
+                            "value": "0xd00319ff7795e528cc1ccd28bd6e08e46a42130d69ab4992d656773ba5fb323c"
+                        }
+                    },
+                    "lookup": {
+                        "latest": "SwapProxy"
+                    }
+                }
+            }
+        },
+        "universal-router-2_0": {
+            "name": "Universal Router (2.0)",
+            "tag": "v2.0",
+            "deploy": false,
+            "contracts": {
+                "UniversalRouter": {
+                    "deploy": false,
+                    "params": {
+                        "permit2": {
+                            "name": "Permit 2 address",
+                            "pointer": "protocols.permit2.contracts.Permit2"
+                        },
+                        "v2Factory": {
+                            "name": "Uniswap v2 factory address",
+                            "pointer": "protocols.v2.contracts.UniswapV2Factory"
+                        },
+                        "v3Factory": {
+                            "name": "Uniswap v3 factory address",
+                            "pointer": "protocols.v3.contracts.UniswapV3Factory"
+                        },
+                        "v2PairInitCodeHash": {
+                            "name": "Uniswap v2 pair init code hash",
+                            "type": "bytes32",
+                            "value": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                            "lookup": {
+                                "history": ["UniversalRouter.input.constructor.params.pairInitCodeHash"]
+                            }
+                        },
+                        "v3PoolInitCodeHash": {
+                            "name": "Uniswap v3 pool init code hash",
+                            "type": "bytes32",
+                            "value": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                            "lookup": {
+                                "history": ["UniversalRouter.input.constructor.params.poolInitCodeHash"]
+                            }
+                        },
+                        "v4PoolManager": {
+                            "name": "Pool Manager",
+                            "pointer": "protocols.v4.contracts.PoolManager"
+                        },
+                        "v3NFTPositionManager": {
+                            "name": "Uniswap v3 position manager address",
+                            "pointer": "protocols.v3.contracts.NonfungiblePositionManager"
+                        },
+                        "v4PositionManager": {
+                            "name": "Uniswap v4 position manager address",
+                            "pointer": "protocols.v4.contracts.PositionManager"
                         }
                     },
                     "dependencies": ["weth"],

@@ -1,0 +1,557 @@
+{
+  "chainId": "196",
+  "latest": {
+    "UnsupportedProtocol": {
+      "address": "0x1707327f626496a7b5b3872e7e4d2879df7d7a9f",
+      "proxy": false,
+      "deploymentTxn": "0x1a7278c3b0f6f845bbd3525809b1c38fe243e97bff35b9a678f07cfadcef734d",
+      "timestamp": 1764868314224,
+      "commitHash": "f09f3a7"
+    },
+    "UniswapV2Factory": {
+      "address": "0xdf38f24fe153761634be942f9d859f3dba857e95",
+      "proxy": false,
+      "deploymentTxn": "0x02c2d72fcc74f2ae463b0e5f149bbeca651b763eb64c10183937fbc003d31b5a",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "UniswapV2Router02": {
+      "address": "0x182a927119d56008d921126764bf884221b10f59",
+      "proxy": false,
+      "deploymentTxn": "0xe8ce874142d4e63c92cbd7c2d32df1342938d48076b1872e09c1e148f5837bff",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "UniswapV3Factory": {
+      "address": "0x4b2ab38dbf28d31d467aa8993f6c2585981d6804",
+      "proxy": false,
+      "deploymentTxn": "0x17f08675d84812ca021ba6501ba07c311b08ab7643ed7ef03ce459dfe13ba952",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "UniswapInterfaceMulticall": {
+      "address": "0xe2023f3fa515cf070e07fd9d51c1d236e07843f4",
+      "proxy": false,
+      "deploymentTxn": "0x3b8ca6d321c304b4b5e7531618cca3f37d490e8515b23ef54fe3887c97164ecc",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "QuoterV2": {
+      "address": "0xd1b797d92d87b688193a2b976efc8d577d204343",
+      "proxy": false,
+      "deploymentTxn": "0x9c9feda9466b895b268ba0c8fd95c338f7ee81573548e425df7a9c812f6dd115",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "TickLens": {
+      "address": "0x661e93cca42afacb172121ef892830ca3b70f08d",
+      "proxy": false,
+      "deploymentTxn": "0xb1a05ab75472b6d954f3683ab05861f1661607f5af3ba590bbbf0976379790ad",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "NFTDescriptor": {
+      "address": "0x2e9d45bb7b30549f5216813ada9a6b7982c5b3ed",
+      "proxy": false,
+      "deploymentTxn": "0x61e5a1eddebd722196f29154c3d255a6333eae62dd7184d490635fd01138c3d7",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "NonfungiblePositionManager": {
+      "address": "0x315e413a11ab0df498ef83873012430ca36638ae",
+      "proxy": false,
+      "deploymentTxn": "0x57085379b7f194a8c8663e54b625e6e94aa6b95795b4c3c845e9e869a4a5e514",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "V3Migrator": {
+      "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+      "proxy": false,
+      "deploymentTxn": "0x1b7a5c8d7eaee0a03d4c79514e8831bbd562cbb02453db938849b461d473f816",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "SwapRouter": {
+      "address": "0x7078c4537c04c2b2e52ddba06074dbdacf23ca15",
+      "proxy": false,
+      "deploymentTxn": "0x82b04d4a986c7c54d9e91cba2b2d8a87de459ad1dd6216a9461d42b4833825e1",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "PoolManager": {
+      "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "proxy": false,
+      "deploymentTxn": "0x5a2b3a15e925431b31babdaab5cba18acfbd6fa820f00d2b04c8309001857535",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "PositionDescriptor": {
+      "implementation": "0xf1267b3b3d4e30f5032d856b8c66f7704344b243",
+      "address": "0x9e9fbbef0e1bd752e83de5acff3d0c936a9e5a4b",
+      "proxy": true,
+      "proxyType": "TransparentUpgradeableProxy",
+      "deploymentTxn": "0x6706aaf1612c6c6a7b8665617f5390d1fe9304e396934f9f92b3201f6f4906e0",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "PositionManager": {
+      "address": "0xcf1eafc6928dc385a342e7c6491d371d2871458b",
+      "proxy": false,
+      "deploymentTxn": "0xa518829a7a0b9941c48951e687bc3e78d3c35a39596e44abbf6ab97d1d096671",
+      "timestamp": 1767717302508,
+      "commitHash": "2c1a28f"
+    },
+    "V4Quoter": {
+      "address": "0x8928074ca1b241d8ec02815881c1af11e8bc5219",
+      "proxy": false,
+      "deploymentTxn": "0x158b514937d3577dad7fbda60aaf9154a07aaef4f80ab636fdfcaa3de9da78e5",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "StateView": {
+      "address": "0x76fd297e2d437cd7f76d50f01afe6160f86e9990",
+      "proxy": false,
+      "deploymentTxn": "0xab23672bd372becc23d65016d6d14db7e4dff6d5340ffc4fb695528f73235ef0",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "Quoter": {
+      "address": "0x976183ac3d09840d243a88c0268badb3b3e3259f",
+      "proxy": false,
+      "deploymentTxn": "0x207642aef5b113f33d4a05dc6b6ab8acfa0f3b047d66a927ef9fe4b5d2c5ed18",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "MixedRouteQuoterV2": {
+      "address": "0x2d01411773c8c24805306e89a41f7855c3c4fe65",
+      "proxy": false,
+      "deploymentTxn": "0xcd1dbef176f3f420e8dc62e4fd2232b48ae5ac843d4b816b56c2de1aee6dd8ed",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "SwapRouter02": {
+      "address": "0x4f0c28f5926afda16bf2506d5d9e57ea190f9bca",
+      "proxy": false,
+      "deploymentTxn": "0xef8fb8facb705c8dd1a4d510e36bf69cbe5db18e7311683a2ac6eb4d965453a7",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "UniversalRouter#v2.1": {
+      "address": "0xda00ae15d3a71466517129255255db7c0c0956d3",
+      "proxy": false,
+      "deploymentTxn": "0xef4f41d44a228ab30f23ddcf0fad3ea9801615c99db3acdd57f941cb3b9541d1",
+      "timestamp": 1767717302508,
+      "commitHash": "2c1a28f"
+    },
+    "UniversalRouter#v2.0": {
+      "address": "0x5507749f2c558bb3e162c6e90c314c092e7372ff",
+      "proxy": false,
+      "deploymentTxn": "0x9c328139dbc811d23475825532dacbf4f3b5996cded6af17bc290e5d72cb50f1",
+      "initcodeHash": "2020f2ead4859ca86396db346fa74c45cfb1ea50f6672fbaae3f26b43ea6d841",
+      "timestamp": 1767749509833,
+      "commitHash": "781b4c9"
+    },
+    "UniversalRouter": {
+      "address": "0x1cd182C94fcF42277B80DBB9060F88024809E61E",
+      "proxy": false,
+      "deploymentTxn": "0x61103ae5b7e3e5c5c6843e8bd98e839c0af4277640233107fb75925df6069d33",
+      "initcodeHash": "bec92525acc4f991a822fbc1c19270da52d0ac8f4fc936f56fcd7c972116a6ee",
+      "timestamp": 1789683589000,
+      "commitHash": "802fe4c"
+    },
+    "UniversalRouter#v2.1.2": {
+      "address": "0x1cd182C94fcF42277B80DBB9060F88024809E61E",
+      "proxy": false,
+      "deploymentTxn": "0x61103ae5b7e3e5c5c6843e8bd98e839c0af4277640233107fb75925df6069d33",
+      "initcodeHash": "bec92525acc4f991a822fbc1c19270da52d0ac8f4fc936f56fcd7c972116a6ee",
+      "timestamp": 1789683589000,
+      "commitHash": "802fe4c"
+    },
+    "FeeOnTransferDetector": {
+      "address": "0xfe31f71c1b106eac32f1a19239c9a9a72ddfb900",
+      "proxy": false,
+      "deploymentTxn": "0xf96a806ecf2d375119e64d58ca6993c21047862eb4c9f91276a9b1a2ed24cb23",
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    "CaliburEntry": {
+      "address": "0x000000009b1d0af20d8c6d0a44e162d11f9b8f00",
+      "proxy": false,
+      "deploymentTxn": "0xe00e6798eb016405c740c24272368395e578193cb9ab8e68284a0e19d6dac77a",
+      "timestamp": 1764932489402,
+      "commitHash": "cdb2417"
+    },
+    "ERC7914Detector": {
+      "address": "0xc470458fc6a7e43471b31e6a2eb2612215a7102e",
+      "proxy": false,
+      "deploymentTxn": "0x955cd44ebeeffae2c133e28ab977bf6573f250bb3fce8c3b42c4f81372bbe776",
+      "timestamp": 1764932489402,
+      "commitHash": "cdb2417"
+    },
+    "SwapProxy": {
+      "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+      "proxy": false,
+      "deploymentTxn": "0x1a3805b1bc91f52922e15eefc480b3eed18789dee1ce2724aae28ee9239f574f",
+      "timestamp": 1780520043000,
+      "commitHash": "2899307"
+    },
+    "ReservesLens": {
+      "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+      "proxy": false,
+      "deploymentTxn": "0xab62749ad0fa1d14665008cf13716256c550fec2c50ae419078124fb65e9239e",
+      "timestamp": 1783981965000,
+      "commitHash": "b08eb66"
+    }
+  },
+  "history": [
+    {
+      "contracts": {
+        "SwapProxy": {
+          "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+          "proxy": false,
+          "deploymentTxn": "0x1a3805b1bc91f52922e15eefc480b3eed18789dee1ce2724aae28ee9239f574f",
+          "initcodeHash": "342d83f4d7400dd603e2a6829db9cb032e7f62a2dda94746f2acd4e7e881bb2f",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1780520043000,
+      "commitHash": "2899307"
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.0": {
+          "address": "0x5507749f2c558bb3e162c6e90c314c092e7372ff",
+          "proxy": false,
+          "deploymentTxn": "0x9c328139dbc811d23475825532dacbf4f3b5996cded6af17bc290e5d72cb50f1",
+          "initcodeHash": "2020f2ead4859ca86396db346fa74c45cfb1ea50f6672fbaae3f26b43ea6d841",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+                "v2Factory": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+                "v3Factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+                "v3NFTPositionManager": "0x315e413A11AB0df498eF83873012430ca36638Ae",
+                "v4PositionManager": "0xcF1EAFC6928dC385A342E7C6491d371d2871458"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1767749509833,
+      "commitHash": "781b4c9"
+    },
+    {
+      "contracts": {
+        "PositionManager": {
+          "address": "0xcf1eafc6928dc385a342e7c6491d371d2871458b",
+          "proxy": false,
+          "deploymentTxn": "0xa518829a7a0b9941c48951e687bc3e78d3c35a39596e44abbf6ab97d1d096671",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "300000",
+              "_tokenDescriptor": "0x9e9FBbEf0e1Bd752E83De5aCff3D0c936A9E5A4b",
+              "_weth9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b"
+            }
+          }
+        },
+        "UniversalRouter#v2.1": {
+          "address": "0xda00ae15d3a71466517129255255db7c0c0956d3",
+          "proxy": false,
+          "deploymentTxn": "0xef4f41d44a228ab30f23ddcf0fad3ea9801615c99db3acdd57f941cb3b9541d1",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+                "v2Factory": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+                "v3Factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+                "v3NFTPositionManager": "0x315e413A11AB0df498eF83873012430ca36638Ae",
+                "v4PositionManager": "0xcF1EAFC6928dC385A342E7C6491d371d2871458b",
+                "spokePool": "0x1707327F626496A7b5b3872e7E4d2879Df7d7a9"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1767717302508,
+      "commitHash": "2c1a28f"
+    },
+    {
+      "contracts": {
+        "CaliburEntry": {
+          "address": "0x000000009b1d0af20d8c6d0a44e162d11f9b8f00",
+          "proxy": false,
+          "deploymentTxn": "0xe00e6798eb016405c740c24272368395e578193cb9ab8e68284a0e19d6dac77a",
+          "input": {
+            "constructor": {}
+          }
+        },
+        "ERC7914Detector": {
+          "address": "0xc470458fc6a7e43471b31e6a2eb2612215a7102e",
+          "proxy": false,
+          "deploymentTxn": "0x955cd44ebeeffae2c133e28ab977bf6573f250bb3fce8c3b42c4f81372bbe776",
+          "input": {
+            "constructor": {
+              "_caliburAddress": "0x000000009B1D0aF20D8C6d0A44e162d11F9b8f00"
+            }
+          }
+        }
+      },
+      "timestamp": 1764932489402,
+      "commitHash": "cdb2417"
+    },
+    {
+      "contracts": {
+        "UniswapV2Factory": {
+          "address": "0xdf38f24fe153761634be942f9d859f3dba857e95",
+          "proxy": false,
+          "deploymentTxn": "0x02c2d72fcc74f2ae463b0e5f149bbeca651b763eb64c10183937fbc003d31b5a",
+          "input": {
+            "constructor": {
+              "_feeToSetter": "0x2BAD8182C09F50c8318d769245beA52C32Be46CD"
+            }
+          }
+        },
+        "UniswapV2Router02": {
+          "address": "0x182a927119d56008d921126764bf884221b10f59",
+          "proxy": false,
+          "deploymentTxn": "0xe8ce874142d4e63c92cbd7c2d32df1342938d48076b1872e09c1e148f5837bff",
+          "input": {
+            "constructor": {
+              "_factory": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+              "_WETH": "0xe538905cf8410324e03A5A23C1c177a474D59b2b"
+            }
+          }
+        },
+        "UniswapV3Factory": {
+          "address": "0x4b2ab38dbf28d31d467aa8993f6c2585981d6804",
+          "proxy": false,
+          "deploymentTxn": "0x17f08675d84812ca021ba6501ba07c311b08ab7643ed7ef03ce459dfe13ba952",
+          "input": {
+            "constructor": {}
+          }
+        },
+        "UniswapInterfaceMulticall": {
+          "address": "0xe2023f3fa515cf070e07fd9d51c1d236e07843f4",
+          "proxy": false,
+          "deploymentTxn": "0x3b8ca6d321c304b4b5e7531618cca3f37d490e8515b23ef54fe3887c97164ecc",
+          "input": {
+            "constructor": {}
+          }
+        },
+        "QuoterV2": {
+          "address": "0xd1b797d92d87b688193a2b976efc8d577d204343",
+          "proxy": false,
+          "deploymentTxn": "0x9c9feda9466b895b268ba0c8fd95c338f7ee81573548e425df7a9c812f6dd115",
+          "input": {
+            "constructor": {
+              "_factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_WETH9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b"
+            }
+          }
+        },
+        "TickLens": {
+          "address": "0x661e93cca42afacb172121ef892830ca3b70f08d",
+          "proxy": false,
+          "deploymentTxn": "0xb1a05ab75472b6d954f3683ab05861f1661607f5af3ba590bbbf0976379790ad",
+          "input": {
+            "constructor": {}
+          }
+        },
+        "NFTDescriptor": {
+          "address": "0x2e9d45bb7b30549f5216813ada9a6b7982c5b3ed",
+          "proxy": false,
+          "deploymentTxn": "0x61e5a1eddebd722196f29154c3d255a6333eae62dd7184d490635fd01138c3d7",
+          "input": {
+            "constructor": {}
+          }
+        },
+        "NonfungiblePositionManager": {
+          "address": "0x315e413a11ab0df498ef83873012430ca36638ae",
+          "proxy": false,
+          "deploymentTxn": "0x57085379b7f194a8c8663e54b625e6e94aa6b95795b4c3c845e9e869a4a5e514",
+          "input": {
+            "constructor": {
+              "_factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_WETH9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+              "_tokenDescriptor_": "0x003aa18c6E682dB80Cf4aa17261CcbFfd28690CE"
+            }
+          }
+        },
+        "V3Migrator": {
+          "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+          "proxy": false,
+          "deploymentTxn": "0x1b7a5c8d7eaee0a03d4c79514e8831bbd562cbb02453db938849b461d473f816",
+          "input": {
+            "constructor": {
+              "_factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_WETH9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+              "_nonfungiblePositionManager": "0x315e413A11AB0df498eF83873012430ca36638Ae"
+            }
+          }
+        },
+        "SwapRouter": {
+          "address": "0x7078c4537c04c2b2e52ddba06074dbdacf23ca15",
+          "proxy": false,
+          "deploymentTxn": "0x82b04d4a986c7c54d9e91cba2b2d8a87de459ad1dd6216a9461d42b4833825e1",
+          "input": {
+            "constructor": {
+              "_factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_WETH9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b"
+            }
+          }
+        },
+        "PoolManager": {
+          "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+          "proxy": false,
+          "deploymentTxn": "0x5a2b3a15e925431b31babdaab5cba18acfbd6fa820f00d2b04c8309001857535",
+          "input": {
+            "constructor": {
+              "initialOwner": "0x2BAD8182C09F50c8318d769245beA52C32Be46CD"
+            }
+          }
+        },
+        "PositionDescriptor": {
+          "implementation": "0xf1267b3b3d4e30f5032d856b8c66f7704344b243",
+          "address": "0x9e9fbbef0e1bd752e83de5acff3d0c936a9e5a4b",
+          "proxy": true,
+          "proxyType": "TransparentUpgradeableProxy",
+          "deploymentTxn": "0x6706aaf1612c6c6a7b8665617f5390d1fe9304e396934f9f92b3201f6f4906e0",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+              "_wrappedNative": "0xe538905cf8410324e03A5A23C1c177a474D59b2b",
+              "_nativeCurrencyLabelBytes": "0x4f4b420000000000000000000000000000000000000000000000000000000000"
+            },
+            "initializeData": "0x"
+          }
+        },
+        "V4Quoter": {
+          "address": "0x8928074ca1b241d8ec02815881c1af11e8bc5219",
+          "proxy": false,
+          "deploymentTxn": "0x158b514937d3577dad7fbda60aaf9154a07aaef4f80ab636fdfcaa3de9da78e5",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32"
+            }
+          }
+        },
+        "StateView": {
+          "address": "0x76fd297e2d437cd7f76d50f01afe6160f86e9990",
+          "proxy": false,
+          "deploymentTxn": "0xab23672bd372becc23d65016d6d14db7e4dff6d5340ffc4fb695528f73235ef0",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32"
+            }
+          }
+        },
+        "Quoter": {
+          "address": "0x976183ac3d09840d243a88c0268badb3b3e3259f",
+          "proxy": false,
+          "deploymentTxn": "0x207642aef5b113f33d4a05dc6b6ab8acfa0f3b047d66a927ef9fe4b5d2c5ed18",
+          "input": {
+            "constructor": {
+              "_factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804"
+            }
+          }
+        },
+        "MixedRouteQuoterV2": {
+          "address": "0x2d01411773c8c24805306e89a41f7855c3c4fe65",
+          "proxy": false,
+          "deploymentTxn": "0xcd1dbef176f3f420e8dc62e4fd2232b48ae5ac843d4b816b56c2de1aee6dd8ed",
+          "input": {
+            "constructor": {
+              "_uniswapV4PoolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+              "_uniswapV3Poolfactory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_uniswapV2Poolfactory": "0xDf38F24fE153761634Be942F9d859f3DBA857E95"
+            }
+          }
+        },
+        "SwapRouter02": {
+          "address": "0x4f0c28f5926afda16bf2506d5d9e57ea190f9bca",
+          "proxy": false,
+          "deploymentTxn": "0xef8fb8facb705c8dd1a4d510e36bf69cbe5db18e7311683a2ac6eb4d965453a7",
+          "input": {
+            "constructor": {
+              "_factoryV2": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+              "factoryV3": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+              "_positionManager": "0x315e413A11AB0df498eF83873012430ca36638Ae",
+              "_WETH9": "0xe538905cf8410324e03A5A23C1c177a474D59b2b"
+            }
+          }
+        },
+        "FeeOnTransferDetector": {
+          "address": "0xfe31f71c1b106eac32f1a19239c9a9a72ddfb900",
+          "proxy": false,
+          "deploymentTxn": "0xf96a806ecf2d375119e64d58ca6993c21047862eb4c9f91276a9b1a2ed24cb23",
+          "input": {
+            "constructor": {
+              "_factoryV2": "0xDf38F24fE153761634Be942F9d859f3DBA857E95"
+            }
+          }
+        }
+      },
+      "timestamp": 1764875909160,
+      "commitHash": "f09f3a7"
+    },
+    {
+      "contracts": {
+        "UnsupportedProtocol": {
+          "address": "0x1707327f626496a7b5b3872e7e4d2879df7d7a9f",
+          "proxy": false,
+          "deploymentTxn": "0x1a7278c3b0f6f845bbd3525809b1c38fe243e97bff35b9a678f07cfadcef734d",
+          "input": {
+            "constructor": {}
+          }
+        }
+      },
+      "timestamp": 1764868314224,
+      "commitHash": "f09f3a7"
+    },
+    {
+      "contracts": {
+        "UnsupportedProtocol": {
+          "address": "0xf2d4fe1f8156e23c89fba9929f75e171a3fe605c",
+          "proxy": false,
+          "deploymentTxn": "0x0285817aa30c9f94ed1a39d0f64c9a51e8a49813d9b07a7c0ee8537c89adf6c2",
+          "input": {
+            "constructor": {}
+          }
+        }
+      },
+      "timestamp": 1764861402009,
+      "commitHash": "f777a04"
+    },
+    {
+      "contracts": {
+        "ReservesLens": {
+          "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+          "proxy": false,
+          "deploymentTxn": "0xab62749ad0fa1d14665008cf13716256c550fec2c50ae419078124fb65e9239e",
+          "initcodeHash": "6c7ca10687a2f929c8c16fa6323306255526ef96fb820be2822bb7631af873f8",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1783981965000,
+      "commitHash": "b08eb66"
+    }
+  ]
+}

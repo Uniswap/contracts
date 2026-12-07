@@ -5,35 +5,36 @@
       "address": "0xc470458fc6a7e43471b31e6a2eb2612215a7102e",
       "proxy": false,
       "deploymentTxn": "0xdf55d820307711320819d4fb080902214d130d4d0c4e3321341a8eea11980a6c",
-      "timestamp": 1756326351,
+      "timestamp": 1756326351000,
       "commitHash": "320811c"
     },
     "WstETHHook": {
       "address": "0xcdde8f9c3414a00f804e5c565eed9949ad17e888",
       "proxy": false,
       "deploymentTxn": "0x8c5526a3239bd3994144bae9d762efa945485ac9da9c51f53734a02ff9c62da2",
-      "timestamp": 1756326351,
+      "timestamp": 1756326351000,
       "commitHash": "320811c"
     },
     "WstETHRoutingHook": {
       "address": "0x3ac6e14a142251eb3fe739399e0a8da81ed06888",
       "proxy": false,
       "deploymentTxn": "0xbe0998cacc36d9689aaa6ada9975df5bf480b486cdd568a50b8140007f8fca81",
-      "timestamp": 1756326351,
+      "timestamp": 1756326351000,
       "commitHash": "320811c"
     },
     "WETHHook": {
       "address": "0x57991106cb7aa27e2771beda0d6522f68524a888",
       "proxy": false,
       "deploymentTxn": "0x4d0a27817e26b192727a0d22086852f0394b788264de01ccf0293cfc63b25e99",
-      "timestamp": 1746213763,
+      "timestamp": 1746213763000,
       "commitHash": "c797b9e"
     },
     "MixedRouteQuoterV2": {
-      "address": "0xE63C5F5005909E96b5aA9CE10744CCE70eC16CC3",
+      "address": "0xD0372023c4938B9984eFe75247461a4ABB36974B",
       "proxy": false,
-      "deploymentTxn": "0xa066fbaed2170a828193d09be87073fc7ba003fa14214a2e08d41b07156f81f9",
-      "timestamp": 1738194683
+      "deploymentTxn": "0xb1a5f22a1715eab6dd82c7f05b10e81a885d1b3afe57b9e25b9331b754be5ef6",
+      "timestamp": 1792178363000,
+      "commitHash": "143ebc1"
     },
     "PositionDescriptor": {
       "address": "0xd1428ba554f4c8450b763a0b2040a4935c63f06c",
@@ -42,114 +43,138 @@
       "proxyType": "TransparentUpgradeableProxy",
       "deploymentTxn": "0xf1670f6207b57912bacf5dd33045fa2ae7f3754f4933c11e5d8f892bf27d8977",
       "proxyAdmin": null,
-      "timestamp": 1737658355,
+      "timestamp": 1737658355000,
       "commitHash": "2656054"
     },
     "PositionManager": {
       "address": "0xbd216513d74c8cf14cf4747e6aaa6420ff64ee9e",
       "proxy": false,
       "deploymentTxn": "0x9b4fa07bf2fb896e4d09479402eb587e89195dd3a33ceacfc95ce3e410f7fd4c",
-      "timestamp": 1737658355,
+      "timestamp": 1737658355000,
       "commitHash": "2656054"
     },
     "V4Quoter": {
-      "address": "0x52f0e24d1c21c8a0cb1e5a5dd6198556bd9e1203",
+      "address": "0x99bd42B2B22e531f283b7F8a86dFf631EB16A9D1",
       "proxy": false,
-      "deploymentTxn": "0xc56194b3e8eb020eefcd6aafa6e445d331f0f174adf504ec831ce6a0ebf9a059",
-      "timestamp": 1737658355,
-      "commitHash": "2656054"
+      "deploymentTxn": "0xb7ce7cae387606359384371c6eda5972051e1bea816c8b46e59499e810fd97c5",
+      "timestamp": 1746819263000
     },
     "StateView": {
       "address": "0x7ffe42c4a5deea5b0fec41c94c136cf115597227",
       "proxy": false,
       "deploymentTxn": "0x3d71d82b2c02425520a1296de1513ab45c4fc6e4768582673ae68aff4bb1b3f0",
-      "timestamp": 1737658355,
+      "timestamp": 1737658355000,
       "commitHash": "2656054"
     },
-    "UniversalRouter": {
-      "address": "0xd92a36b0000531ef3063ded4de20a0783308446c",
+    "UniversalRouter#v2.2": {
+      "address": "0xab863e752bf67d8dcdd929eaae9be9dc83fb3bbb",
       "proxy": false,
-      "deploymentTxn": "0xc4c3e553b5a5067baf9504257279483ec4e5e08268010d3ec4e3f256e2f7cd1e",
-      "timestamp": 1763594449915,
-      "commitHash": "d2d9c4a"
+      "deploymentTxn": "0x205624ca1d3e852c37b5f00f86208ec62a2576e4b94d58dd52ef6294bc306a06",
+      "initcodeHash": "333cfa85fc1c2d0383be5624e27637a2a11fdf40c51bdcdb8676f228ac48af1b",
+      "timestamp": 1789758327025,
+      "commitHash": "e34ba78"
+    },
+    "UniversalRouter": {
+      "address": "0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85",
+      "proxy": false,
+      "deploymentTxn": "0x350510f7398242ffc778c086ae6bbe9cc744c33a04468f1a7978e54164638257",
+      "initcodeHash": "7ac51bd61806bfc9a093d14441b6843e62c372e73f59aad77a56f6e1341a1b49",
+      "timestamp": 1789681571000,
+      "commitHash": "802fe4c"
+    },
+    "UniversalRouter#v2.1.2": {
+      "address": "0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85",
+      "proxy": false,
+      "deploymentTxn": "0x350510f7398242ffc778c086ae6bbe9cc744c33a04468f1a7978e54164638257",
+      "initcodeHash": "7ac51bd61806bfc9a093d14441b6843e62c372e73f59aad77a56f6e1341a1b49",
+      "timestamp": 1789681571000,
+      "commitHash": "802fe4c"
+    },
+    "UniversalRouter#v2.1.1": {
+      "address": "0x4C82D1fBFe28C977cBB58D8C7FF8FCF9F70a2cCA",
+      "proxy": false,
+      "deploymentTxn": "0xbf12638984e1df26675d23c12e935897f207d079cb9df1b01604a1a08c39c2a2",
+      "initcodeHash": "",
+      "timestamp": 1773791051000,
+      "commitHash": "999d561"
     },
     "PoolManager": {
       "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
       "proxy": false,
       "deploymentTxn": "0x747e0e02b7590eed32cface28e83260884e0b80675f5ae223c6888053aa68528",
-      "timestamp": 1737649007
+      "timestamp": 1737649007000
     },
     "FeeOnTransferDetector": {
       "address": "0xbc708B192552e19A088b4C4B8772aEeA83bCf760",
       "proxy": false,
       "deploymentTxn": "0xc184f784fc37c08b91117b799e93bf45afd6007dc5ad8deff5820ef14497e4b3",
-      "timestamp": 1720536311
+      "timestamp": 1720536311000
     },
     "FeeCollector": {
       "address": "0x000000fee13a103A10D593b9AE06b3e05F2E7E1c",
       "proxy": false,
       "deploymentTxn": "0xb43e27f11f83fdcf42fee9d18e14fa6dce19a6dd0dc229677ca31c943be4c447",
-      "timestamp": 1715294699
+      "timestamp": 1715294699000
     },
     "V2DutchOrderReactor": {
       "address": "0x00000011F84B9aa48e5f8aA8B9897600006289Be",
       "proxy": false,
       "deploymentTxn": "0x5d80bc56d21ac5cb858a1445dfc8ec7fe2edfec5366a945f6ace185b0ff4315d",
-      "timestamp": 1715040671
+      "timestamp": 1715040671000
     },
     "Quoter": {
       "address": "0x5e55C9e631FAE526cd4B0526C4818D6e0a9eF0e3",
       "proxy": false,
       "deploymentTxn": "0x987a4ebc41d0713ffa5ffa7de5e5de8c243face6c92318272eeef3f78f3fe32c",
-      "timestamp": 1713205295
+      "timestamp": 1713205295000
     },
     "OrderQuoter": {
       "address": "0x54539967a06Fc0E3C3ED0ee320Eb67362D13C5fF",
       "proxy": false,
       "deploymentTxn": "0x7743c23afeca03c875e3664159eb71381d981a0e689ed7e8adceea6db769f107",
-      "timestamp": 1690383395
+      "timestamp": 1690383395000
     },
     "ExclusiveDutchOrderReactor": {
       "address": "0x6000da47483062A0D734Ba3dc7576Ce6A0B645C4",
       "proxy": false,
       "deploymentTxn": "0xa86efffcc790c0c65c83b0aab4c8cbfff1c6195a8276ef9f5dbe99f50e48d9f2",
-      "timestamp": 1690383395
+      "timestamp": 1690383395000
     },
     "Permit2": {
       "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
       "proxy": false,
       "deploymentTxn": "0xf2f1fe96c16ee674bb7fcee166be52465a418927d124f5f1d231b36eae65d377",
-      "timestamp": 1668647879
+      "timestamp": 1668647879000
     },
     "MixedRouteQuoterV1": {
       "address": "0x84E44095eeBfEC7793Cd7d5b57B7e401D7f1cA2E",
       "proxy": false,
       "deploymentTxn": "0x6290f7b4024dd5fcc9c482e981bfc0a241dc1ae78e68d407d929c867bbcdb80f",
-      "timestamp": 1658510580
+      "timestamp": 1658510580000
     },
     "SwapRouter02": {
       "address": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
       "proxy": false,
       "deploymentTxn": "0x7299cca7203f60a831756e043f4c2ccb0ee6cb7cf8aed8420f0ae99a16883a2b",
-      "timestamp": 1639503446
+      "timestamp": 1639503446000
     },
     "QuoterV2": {
       "address": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e",
       "proxy": false,
       "deploymentTxn": "0xff27d2945a7ce3e3682ad077f29b2bfdc819931a1e7fd4507fb9114a8861084e",
-      "timestamp": 1638401744
+      "timestamp": 1638401744000
     },
     "V3Migrator": {
       "address": "0xA5644E29708357803b5A882D272c41cC0dF92B34",
       "proxy": false,
       "deploymentTxn": "0x399fa9a469d5bdf41130b35298ce25f0be3601dbce0629725f0dba7d37bcd699",
-      "timestamp": 1620156926
+      "timestamp": 1620156926000
     },
     "NonfungiblePositionManager": {
       "address": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
       "proxy": false,
       "deploymentTxn": "0xc5eabeff36dc4593e58ede208838105815106e5a11aa725638d72b43f88e5fb2",
-      "timestamp": 1620156913
+      "timestamp": 1620156913000
     },
     "NonfungibleTokenPositionDescriptor": {
       "address": "0xEe6A57eC80ea46401049E92587E52f5Ec1c24785",
@@ -158,53 +183,413 @@
       "proxyType": "TransparentUpgradeableProxy",
       "deploymentTxn": "0x453325d71464a4c932f1367a3b67d76265051e160dc59027e8242b1857aad880",
       "proxyAdmin": "0xB753548F6E010e7e680BA186F9Ca1BdAB2E90cf2",
-      "timestamp": 1620156813
+      "timestamp": 1620156813000
     },
     "NFTDescriptor": {
       "address": "0x42B24A95702b9986e82d421cC3568932790A48Ec",
       "proxy": false,
       "deploymentTxn": "0xb722fce9e757d6a005678267984e86f2ee220edcc8405e60e5ccdcc1a1238e45",
-      "timestamp": 1620156734
+      "timestamp": 1620156734000
     },
     "SwapRouter": {
       "address": "0xE592427A0AEce92De3Edee1F18E0157C05861564",
       "proxy": false,
       "deploymentTxn": "0xe881c43cd88063e84a1d0283f41ee5348239b259c0d17a7e2e4552da3f4b2bc7",
-      "timestamp": 1620156641
+      "timestamp": 1620156641000
     },
     "TickLens": {
       "address": "0xbfd8137f7d1516D3ea5cA83523914859ec47F573",
       "proxy": false,
       "deploymentTxn": "0x73ae3fbc5d17ade6ca9bd0fdb9014dcc0b540e3b9bc5db89d0103889b930b215",
-      "timestamp": 1620156542
+      "timestamp": 1620156542000
     },
     "UniswapV3Factory": {
       "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
       "proxy": false,
       "deploymentTxn": "0x1e20cd6d47d7021ae7e437792823517eeadd835df09dde17ab45afd7a5df4603",
-      "timestamp": 1620156420
+      "timestamp": 1620156420000
     },
     "UniswapV2Router02": {
       "address": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D",
       "proxy": false,
       "deploymentTxn": "0x4fc1580e7f66c58b7c26881cce0aab9c3509afe6e507527f30566fbf8039bcd0",
-      "timestamp": 1591388241
+      "timestamp": 1591388241000
     },
     "UniswapV2Factory": {
       "address": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
       "proxy": false,
       "deploymentTxn": "0xc31d7e7e85cab1d38ce1b8ac17e821ccd47dbde00f9d57f2bd8613bff9428396",
-      "timestamp": 1588610042
+      "timestamp": 1588610042000
     },
     "CaliburEntry": {
       "address": "0x000000009b1d0af20d8c6d0a44e162d11f9b8f00",
       "proxy": false,
       "deploymentTxn": "0xf7d094c82512c971d821190e914eada76eec34da638736f09fa2fe1a9456d894",
-      "timestamp": 1748028805,
+      "timestamp": 1748028805000,
       "commitHash": "0a52cd5"
+    },
+    "PermissionsAdapterFactory": {
+      "address": "0x7da911490ca4663e572ea9c8154f3cdebce16452",
+      "proxy": false,
+      "deploymentTxn": "0x01cddeeabe529dd559b363610ca343279c50b7cfee92d6eb838b83b9da2e0e06",
+      "initcodeHash": "ec9d25127742f7d7fd4bb2dc62d0fc3f017eacb8a7cc7533d115abf9b8f7dd8d",
+      "timestamp": 1786474295000
+    },
+    "PermissionedPositionManager": {
+      "address": "0xd7be746b6b29f6185a01013e944313e1704c971f",
+      "proxy": false,
+      "deploymentTxn": "0xb09b30b817e5e6cba3deaf76bcf2f95fe3c01009f11e316ed564e04895e5a21b",
+      "initcodeHash": "cb38eb1a3fb1bd1fc5eeb9f22ca1b622d0815a27844dcc5b59e38140dc458a1a",
+      "timestamp": 1789760831000
+    },
+    "PermissionedHooks": {
+      "address": "0x499a724ab630549f14c995ec41a8e04fa3fd28c0",
+      "proxy": false,
+      "deploymentTxn": "0xa340e7803f290abeaf6c7fc14ffc6e195a3d2c8223f549d4df220734899f08c0",
+      "initcodeHash": "2973a7defd1d837f6e7eeea15adc7e83b334dd507a2f6842fae685d45c2addf1",
+      "timestamp": 1786490351000
+    },
+    "SwapProxy": {
+      "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+      "proxy": false,
+      "deploymentTxn": "0xc5a5d5d0d8d88c2bf201e910adf85481693d97a2a4e9b36eba8a18aa3a359f7e",
+      "timestamp": 1780511567000,
+      "commitHash": "484b405"
+    },
+    "ReservesLens": {
+      "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+      "proxy": false,
+      "deploymentTxn": "0x7194e67256decab2de16282766e2d8188bad9d67d910ab73cb475632f3aa033b",
+      "timestamp": 1783982003000,
+      "commitHash": "b08eb66"
     }
   },
   "history": [
+    {
+      "contracts": {
+        "PermissionedPositionManager#cb38eb1a": {
+          "address": "0xd7be746b6b29f6185a01013e944313e1704c971f",
+          "proxy": false,
+          "deploymentTxn": "0xb09b30b817e5e6cba3deaf76bcf2f95fe3c01009f11e316ed564e04895e5a21b",
+          "initcodeHash": "cb38eb1a3fb1bd1fc5eeb9f22ca1b622d0815a27844dcc5b59e38140dc458a1a",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "150000",
+              "_tokenDescriptor": "0xd1428Ba554F4C8450b763a0B2040A4935c63f06C",
+              "_weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+              "_permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452",
+              "_deliveryGasLimit": "500000"
+            }
+          }
+        }
+      },
+      "timestamp": 1789760831000
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.2": {
+          "address": "0xab863e752bf67d8dcdd929eaae9be9dc83fb3bbb",
+          "proxy": false,
+          "deploymentTxn": "0x205624ca1d3e852c37b5f00f86208ec62a2576e4b94d58dd52ef6294bc306a06",
+          "initcodeHash": "333cfa85fc1c2d0383be5624e27637a2a11fdf40c51bdcdb8676f228ac48af1b",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "v2Factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+                "v3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+                "permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452",
+                "v3NFTPositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+                "v4PositionManager": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+                "spokePool": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1789758327025,
+      "commitHash": "e34ba78"
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.1.2": {
+          "address": "0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85",
+          "proxy": false,
+          "deploymentTxn": "0x350510f7398242ffc778c086ae6bbe9cc744c33a04468f1a7978e54164638257",
+          "initcodeHash": "7ac51bd61806bfc9a093d14441b6843e62c372e73f59aad77a56f6e1341a1b49",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "v2Factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+                "v3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+                "v3NFTPositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+                "v4PositionManager": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+                "spokePool": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1789681571000
+    },
+    {
+      "contracts": {
+        "PermissionedHooks#2973a7de": {
+          "address": "0x499a724ab630549f14c995ec41a8e04fa3fd28c0",
+          "proxy": false,
+          "deploymentTxn": "0xa340e7803f290abeaf6c7fc14ffc6e195a3d2c8223f549d4df220734899f08c0",
+          "initcodeHash": "2973a7defd1d837f6e7eeea15adc7e83b334dd507a2f6842fae685d45c2addf1",
+          "input": {
+            "constructor": {
+              "manager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452"
+            }
+          }
+        }
+      },
+      "timestamp": 1786490351000
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.2": {
+          "address": "0x0542093271a31f6fc1dadb232bd59eeb27de780f",
+          "proxy": false,
+          "deploymentTxn": "0xea21b0fdaacf8300d014bdc92fcdd127794953c7b81149da0ea78f6d682063a5",
+          "initcodeHash": "db0a232c595e77655f35e5572e1805750acb832117524807669f3a2d58d9e5ad",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "v2Factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+                "v3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+                "permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452",
+                "v3NFTPositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+                "v4PositionManager": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+                "spokePool": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1786476491000
+    },
+    {
+      "contracts": {
+        "PermissionedPositionManager#0147c732": {
+          "address": "0x63bd7e5d4ecfaa74d82ae1de98f476c935a81973",
+          "proxy": false,
+          "deploymentTxn": "0x49f11b984f0d900aeeebec8eba63e2dc6e8b4e4472d09fe6d16d562a76d35b75",
+          "initcodeHash": "0147c73217c12008b63c0420d84fc3e27d6754c5436e65d42d64fd21de74960c",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "150000",
+              "_tokenDescriptor": "0xd1428Ba554F4C8450b763a0B2040A4935c63f06C",
+              "_weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+              "_permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452"
+            }
+          }
+        }
+      },
+      "timestamp": 1786474307000
+    },
+    {
+      "contracts": {
+        "PermissionsAdapterFactory#ec9d2512": {
+          "address": "0x7da911490ca4663e572ea9c8154f3cdebce16452",
+          "proxy": false,
+          "deploymentTxn": "0x01cddeeabe529dd559b363610ca343279c50b7cfee92d6eb838b83b9da2e0e06",
+          "initcodeHash": "ec9d25127742f7d7fd4bb2dc62d0fc3f017eacb8a7cc7533d115abf9b8f7dd8d",
+          "input": {
+            "constructor": {
+              "poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90"
+            }
+          }
+        }
+      },
+      "timestamp": 1786474295000
+    },
+    {
+      "contracts": {
+        "ReservesLens": {
+          "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+          "proxy": false,
+          "deploymentTxn": "0x7194e67256decab2de16282766e2d8188bad9d67d910ab73cb475632f3aa033b",
+          "initcodeHash": "6c7ca10687a2f929c8c16fa6323306255526ef96fb820be2822bb7631af873f8",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1783982003000,
+      "commitHash": "b08eb66"
+    },
+    {
+      "contracts": {
+        "PermissionedHooks#58dc2d9e": {
+          "address": "0x69603ab16110eb0bb5f5e9c8019749ee41a128c0",
+          "proxy": false,
+          "deploymentTxn": "0x12beeb748ea2ea0f8ffc8e17ce3eefcdd9bcbc7e6ca6116cc36b1ad47721810f",
+          "initcodeHash": "58dc2d9e5af20216908fab47142133b3155cfa3c2450bed432e249a3498daea8",
+          "input": {
+            "constructor": {
+              "manager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "permissionsAdapterFactory": "0x38f9Ab57FBE2704EbB727cB20e33201aF0E5F961"
+            }
+          }
+        }
+      },
+      "timestamp": 1782773508953,
+      "commitHash": "48fe9af"
+    },
+    {
+      "contracts": {
+        "SwapProxy": {
+          "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+          "proxy": false,
+          "deploymentTxn": "0xc5a5d5d0d8d88c2bf201e910adf85481693d97a2a4e9b36eba8a18aa3a359f7e",
+          "initcodeHash": "342d83f4d7400dd603e2a6829db9cb032e7f62a2dda94746f2acd4e7e881bb2f",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1780511567000,
+      "commitHash": "484b405"
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.2": {
+          "address": "0xcb640a86855f1a828c27241ba364348de28abe66",
+          "proxy": false,
+          "deploymentTxn": "0xb5ca19786efb2286965b8744f980433f9a81a8dd1a27dfbeaeede9a3c5b69ba7",
+          "initcodeHash": "22a6919c105c80a502ec0f81b262579f98f65e9b1243b04210d70dec040a2ccc",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "v2Factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+                "v3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+                "permissionsAdapterFactory": "0x38f9Ab57FBE2704EbB727cB20e33201aF0E5F961",
+                "v3NFTPositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+                "v4PositionManager": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+                "spokePool": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1779988805502,
+      "commitHash": "f684acb"
+    },
+    {
+      "contracts": {
+        "PermissionedHooks#bb25c343": {
+          "address": "0x378e20c54e0e5db2c134a779ae0c65f0f14fa880",
+          "proxy": false,
+          "deploymentTxn": "0x16aedfee407fb379ffaaa6c2575adcc396119b263f35ffd4dd08132ff00eadb7",
+          "initcodeHash": "bb25c343f9777ab8fd717ab2e0ec094d596e6ad8d9b28e17ffe1d190507a1177",
+          "input": {
+            "constructor": {
+              "manager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "permissionsAdapterFactory": "0x38f9Ab57FBE2704EbB727cB20e33201aF0E5F961"
+            }
+          }
+        }
+      },
+      "timestamp": 1779987077802,
+      "commitHash": "f684acb"
+    },
+    {
+      "contracts": {
+        "PermissionedPositionManager#61aabf28": {
+          "address": "0x89628c9b4ce81951a9bc1f36f0688fad6a6ee248",
+          "proxy": false,
+          "deploymentTxn": "0xd135bef7080a208b8063e833b0ef3e18f6868a6a9366603d004c20d7fd04d034",
+          "initcodeHash": "61aabf282dc5615dba9080298f5457eed1d12bde853947c56f06d74b05a8d4b9",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "150000",
+              "_tokenDescriptor": "0xd1428Ba554F4C8450b763a0B2040A4935c63f06C",
+              "_weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+              "_permissionsAdapterFactory": "0x38f9Ab57FBE2704EbB727cB20e33201aF0E5F961"
+            }
+          }
+        }
+      },
+      "timestamp": 1779986923317,
+      "commitHash": "f684acb"
+    },
+    {
+      "contracts": {
+        "PermissionsAdapterFactory#b45e50e7": {
+          "address": "0x38f9ab57fbe2704ebb727cb20e33201af0e5f961",
+          "proxy": false,
+          "deploymentTxn": "0x5f98b37853032f36e3a9f53dc3090081c4858e8010cc69ace9a199ced11996a1",
+          "initcodeHash": "b45e50e7a9eebb19ded9ca0d6e17323c43488503cfc6b392096ea69a0214a244",
+          "input": {
+            "constructor": {
+              "poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90"
+            }
+          }
+        }
+      },
+      "timestamp": 1779983563761,
+      "commitHash": "f684acb"
+    },
+    {
+      "contracts": {
+        "UniversalRouter#v2.1.1": {
+          "address": "0x4C82D1fBFe28C977cBB58D8C7FF8FCF9F70a2cCA",
+          "proxy": false,
+          "deploymentTxn": "0xbf12638984e1df26675d23c12e935897f207d079cb9df1b01604a1a08c39c2a2",
+          "initcodeHash": "",
+          "input": {
+            "constructor": {
+              "params": {
+                "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                "weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+                "v2Factory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+                "v3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+                "pairInitCodeHash": "0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f",
+                "poolInitCodeHash": "0xe34f199b19b2b4f47f68442619d555527d244f78a3297ea89325f843f87b8b54",
+                "v4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+                "v3NFTPositionManager": "0xC36442b4a4522E871399CD717aBDD847Ab11FE88",
+                "v4PositionManager": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e",
+                "spokePool": "0x5c7BCd6E7De5423a257D81B442095A1a6ced35C5"
+              }
+            }
+          }
+        }
+      },
+      "timestamp": 1773791051000
+    },
     {
       "contracts": {
         "UniversalRouter": {
@@ -267,7 +652,7 @@
           }
         }
       },
-      "timestamp": 1756326351,
+      "timestamp": 1756326351000,
       "commitHash": "320811c"
     },
     {
@@ -283,7 +668,7 @@
           }
         }
       },
-      "timestamp": 1756325186,
+      "timestamp": 1756325186000,
       "commitHash": "320811c"
     },
     {
@@ -297,7 +682,7 @@
           }
         }
       },
-      "timestamp": 1748028805,
+      "timestamp": 1748028805000,
       "commitHash": "0a52cd5"
     },
     {
@@ -325,7 +710,7 @@
           }
         }
       },
-      "timestamp": 1746213763,
+      "timestamp": 1746213763000,
       "commitHash": "c797b9e"
     },
     {
@@ -343,7 +728,7 @@
           }
         }
       },
-      "timestamp": 1738194683
+      "timestamp": 1738194683000
     },
     {
       "contracts": {
@@ -417,7 +802,7 @@
           }
         }
       },
-      "timestamp": 1737658355,
+      "timestamp": 1737658355000,
       "commitHash": "2656054"
     },
     {
@@ -433,7 +818,7 @@
           }
         }
       },
-      "timestamp": 1737649007
+      "timestamp": 1737649007000
     },
     {
       "contracts": {
@@ -448,7 +833,7 @@
           }
         }
       },
-      "timestamp": 1720536311
+      "timestamp": 1720536311000
     },
     {
       "contracts": {
@@ -466,7 +851,7 @@
           }
         }
       },
-      "timestamp": 1715294699
+      "timestamp": 1715294699000
     },
     {
       "contracts": {
@@ -482,7 +867,7 @@
           }
         }
       },
-      "timestamp": 1715040671
+      "timestamp": 1715040671000
     },
     {
       "contracts": {
@@ -497,7 +882,7 @@
           }
         }
       },
-      "timestamp": 1713205295
+      "timestamp": 1713205295000
     },
     {
       "contracts": {
@@ -512,7 +897,7 @@
           }
         }
       },
-      "timestamp": 1706283779
+      "timestamp": 1706283779000
     },
     {
       "contracts": {
@@ -525,7 +910,7 @@
           }
         }
       },
-      "timestamp": 1690383395
+      "timestamp": 1690383395000
     },
     {
       "contracts": {
@@ -541,7 +926,7 @@
           }
         }
       },
-      "timestamp": 1690383395
+      "timestamp": 1690383395000
     },
     {
       "contracts": {
@@ -577,7 +962,7 @@
           }
         }
       },
-      "timestamp": 1682675111
+      "timestamp": 1682675111000
     },
     {
       "contracts": {
@@ -610,7 +995,7 @@
           }
         }
       },
-      "timestamp": 1669722683
+      "timestamp": 1669722683000
     },
     {
       "contracts": {
@@ -623,7 +1008,7 @@
           }
         }
       },
-      "timestamp": 1668647879
+      "timestamp": 1668647879000
     },
     {
       "contracts": {
@@ -640,7 +1025,7 @@
           }
         }
       },
-      "timestamp": 1658510580
+      "timestamp": 1658510580000
     },
     {
       "contracts": {
@@ -658,7 +1043,7 @@
           }
         }
       },
-      "timestamp": 1639503446
+      "timestamp": 1639503446000
     },
     {
       "contracts": {
@@ -674,7 +1059,7 @@
           }
         }
       },
-      "timestamp": 1638401744
+      "timestamp": 1638401744000
     },
     {
       "contracts": {
@@ -691,7 +1076,7 @@
           }
         }
       },
-      "timestamp": 1620156926
+      "timestamp": 1620156926000
     },
     {
       "contracts": {
@@ -708,7 +1093,7 @@
           }
         }
       },
-      "timestamp": 1620156913
+      "timestamp": 1620156913000
     },
     {
       "contracts": {
@@ -731,7 +1116,7 @@
           }
         }
       },
-      "timestamp": 1620156813
+      "timestamp": 1620156813000
     },
     {
       "contracts": {
@@ -744,7 +1129,7 @@
           }
         }
       },
-      "timestamp": 1620156734
+      "timestamp": 1620156734000
     },
     {
       "contracts": {
@@ -760,7 +1145,7 @@
           }
         }
       },
-      "timestamp": 1620156641
+      "timestamp": 1620156641000
     },
     {
       "contracts": {
@@ -776,7 +1161,7 @@
           }
         }
       },
-      "timestamp": 1620156567
+      "timestamp": 1620156567000
     },
     {
       "contracts": {
@@ -789,7 +1174,7 @@
           }
         }
       },
-      "timestamp": 1620156542
+      "timestamp": 1620156542000
     },
     {
       "contracts": {
@@ -802,7 +1187,7 @@
           }
         }
       },
-      "timestamp": 1620156420
+      "timestamp": 1620156420000
     },
     {
       "contracts": {
@@ -818,7 +1203,7 @@
           }
         }
       },
-      "timestamp": 1591388241
+      "timestamp": 1591388241000
     },
     {
       "contracts": {
@@ -833,7 +1218,42 @@
           }
         }
       },
-      "timestamp": 1588610042
+      "timestamp": 1588610042000
+    },
+    {
+      "timestamp": 1746819263000,
+      "contracts": {
+        "V4Quoter": {
+          "address": "0x99bd42B2B22e531f283b7F8a86dFf631EB16A9D1",
+          "proxy": false,
+          "deploymentTxn": "0xb7ce7cae387606359384371c6eda5972051e1bea816c8b46e59499e810fd97c5",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90"
+            }
+          },
+          "note": "Pre-existing CREATE2 deployment (salt 0 via 0x4e59b44847b379578588920cA78FbF26c0B4956C), registered without a new broadcast; runtime bytecode matches the briefcase V4QuoterDeployer initcode run with this PoolManager, and the contract implements msgSender()."
+        }
+      }
+    },
+    {
+      "timestamp": 1792178363000,
+      "contracts": {
+        "MixedRouteQuoterV2": {
+          "address": "0xD0372023c4938B9984eFe75247461a4ABB36974B",
+          "proxy": false,
+          "deploymentTxn": "0xb1a5f22a1715eab6dd82c7f05b10e81a885d1b3afe57b9e25b9331b754be5ef6",
+          "input": {
+            "constructor": {
+              "_uniswapV4PoolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "_uniswapV3Poolfactory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+              "_uniswapV2Poolfactory": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f"
+            }
+          },
+          "commitHash": "143ebc1",
+          "note": "CREATE, deployed with Ignite (run c69a3c7a) from Uniswap/contracts 143ebc1; implements msgSender()."
+        }
+      }
     }
   ]
 }

@@ -5,134 +5,160 @@
       "address": "0x6e8c9d62a16419357ea998229126d2fd6b1ccfbf",
       "proxy": false,
       "deploymentTxn": "0xa29d3c64379c447f72fae69648d09bb5c68781888e8cd405e95a7b3bfedc8a55",
-      "timestamp": 1739539063,
+      "timestamp": 1739539063000,
       "commitHash": "a896bb6"
     },
     "UniversalRouter": {
-      "address": "0x7f9b8d606e0f35e5073abf93695814530b28a37b",
+      "address": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
       "proxy": false,
-      "deploymentTxn": "0x68a2eb98c2e52c2c2a7ec8f690e343b0da2380b63601e86776df836d8392a0a9",
-      "timestamp": 1763598857268,
-      "commitHash": "c0b6b96"
+      "deploymentTxn": "0xfdc54aec50a83e6954e4641c2640c1d752275685c5c0e0d0b22eb85f4637abfb",
+      "initcodeHash": "4a97913e8eff70febc2d88f6ef7bbd914ea9730186b30149d235db99add09c6b",
+      "timestamp": 1789683245000,
+      "commitHash": "802fe4c"
+    },
+    "UniversalRouter#v2.1.2": {
+      "address": "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+      "proxy": false,
+      "deploymentTxn": "0xfdc54aec50a83e6954e4641c2640c1d752275685c5c0e0d0b22eb85f4637abfb",
+      "initcodeHash": "4a97913e8eff70febc2d88f6ef7bbd914ea9730186b30149d235db99add09c6b",
+      "timestamp": 1789683245000,
+      "commitHash": "802fe4c"
     },
     "UniswapInterfaceMulticall": {
       "address": "0xa72e4f582f7c3e2232a9f23a41e53c13d1a647a9",
       "proxy": false,
       "deploymentTxn": "0xdbba5f58a37aef8302e125c1efd65e1b9df6af1c595709d52a946fc5273b299a",
-      "timestamp": 1737578658,
+      "timestamp": 1737578658000,
       "commitHash": "77d52a7"
     },
     "TickLens": {
       "address": "0xa2705406f5f6deeff977edc4eb52617e06b9e7ff",
       "proxy": false,
       "deploymentTxn": "0x292818c36fae4db0af323455839cc579f71ffd348a9ecfe5ce00a68cc5bdf6fe",
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
-    },
-    "NFTDescriptor": {
-      "address": "0x2e9d45bb7b30549f5216813ada9a6b7982c5b3ed",
-      "proxy": false,
-      "deploymentTxn": "0x4c6469b634c0bf639d5378f34b3921036ebfc8325b2f7ea72035b989baa645c4",
-      "timestamp": 1737578658,
+      "timestamp": 1737578658000,
       "commitHash": "77d52a7"
     },
     "PoolManager": {
-      "address": "0x9cb26a7183b2f4515945dc52cb4195b0d2d06c95",
+      "address": "0x00b036b58a818b1bc34d502d3fe730db729e62ac",
       "proxy": false,
-      "deploymentTxn": "0x80dc9fcf2bf641b132aa848faf58fa1b2ae325bbe52ce49b2b339d8eaf35f392",
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
+      "deploymentTxn": "0xedf798170abac5e1bf0a4a3b3ec6ad846a43b53316d2bf34a0f4207c962ed10d",
+      "timestamp": 1793737644000
     },
     "PositionDescriptor": {
-      "address": "0xc4fe8f6cc445fb3f8921cee75830f248a1d1da2f",
-      "implementation": "0x06e356052ae91916fc95a1e65544d0ed60a49632",
-      "proxy": true,
-      "proxyType": "TransparentUpgradeableProxy",
-      "deploymentTxn": "0x8e2dea22951b012a77ebd82b3dac1c95db7f1686ebf3c13bd68fe08448bd7bb8",
-      "proxyAdmin": null,
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
+      "address": "0x4df053553a53d976f82fbcf2a5c7a343e4eb84fa",
+      "proxy": false,
+      "deploymentTxn": "0x24a288750f4195b78df74e96108d9c9deab618a7cce5c01569c3fbcc712675be",
+      "timestamp": 1793737644000
     },
     "PositionManager": {
-      "address": "0x12a98709bb5d0641d61458f85dcafbe17ac2d05c",
+      "address": "0xf969aee60879c54baaed9f3ed26147db216fd664",
       "proxy": false,
-      "deploymentTxn": "0x12e8bb585f23cc0eccf248918c93f2c4acc771f993db4c0a850c744dad5509fa",
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
+      "deploymentTxn": "0x5ca7582035697c5c7dbd398315ad9fafeddcbad64cf298c7eb8ba3408ec5e5ab",
+      "timestamp": 1793737644000
     },
     "V4Quoter": {
-      "address": "0xb2b34025a07af3925313b6b46f8046ee8ffba30b",
+      "address": "0x572B9cDBcd8c2b8F3Fe849B9d250F35284455d7f",
       "proxy": false,
-      "deploymentTxn": "0x78146adcc717333a2b38865e840ecf2b984dfb8a7f22f8d16764c52b7416a446",
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
+      "deploymentTxn": "0x8f2ef97009df29936c15c4a71a497921941dfb8bc4ab52207c4ec26be2219efb",
+      "timestamp": 1793738113000,
+      "commitHash": "143ebc1"
     },
     "StateView": {
-      "address": "0x792d13207744f132943cdde4d37ec89f20ae3b0d",
+      "address": "0xc199f1072a74d4e905aba1a84d9a45e2546b6222",
       "proxy": false,
-      "deploymentTxn": "0x0a50102128ad120a0d1b87e3aee576bf0de2133f1d7c2bf548bcb6a301103945",
-      "timestamp": 1737578658,
-      "commitHash": "77d52a7"
+      "deploymentTxn": "0xe7600bafed08a3571fe77d38a840efa78e493787511929a88f86bb7b225cec00",
+      "timestamp": 1793737644000
     },
     "Quoter": {
       "address": "0x81efdb2af4fb1a556c33a5dd4ecfeedb970fc034",
       "proxy": false,
       "deploymentTxn": "0xc86ecedaedffade8c5d352f87c5204ff9763f1254f0c609ff7eaae88021a6eb1",
-      "timestamp": 1737578658,
+      "timestamp": 1737578658000,
       "commitHash": "77d52a7"
     },
     "SwapRouter02": {
       "address": "0xd1AAE39293221B77B0C71fBD6dCb7Ea29Bb5B166",
       "proxy": false,
       "deploymentTxn": "0x9f517a28483c4adf251813679a211e0f397d6b6d35fd1ca7c09862707338be07",
-      "timestamp": 1727992456
+      "timestamp": 1727992456000
     },
     "QuoterV2": {
       "address": "0x6Dd37329A1A225a6Fca658265D460423DCafBF89",
       "proxy": false,
       "deploymentTxn": "0x1021b3919393e7c00b7692eb61b171bc5b599bfd654da90298b0c028da2a0619",
-      "timestamp": 1727992450
+      "timestamp": 1727992450000
     },
     "V3Migrator": {
       "address": "0xb5FA244C9d6D04B2FBac84418b3c4910ED1Ae5f2",
       "proxy": false,
       "deploymentTxn": "0xdfce30caf2b347322780affc3b51413c2bb63c19da45e1262e9a07933ed0c3e1",
-      "timestamp": 1727992437
+      "timestamp": 1727992437000
     },
     "CaliburEntry": {
       "address": "0x000000009b1d0af20d8c6d0a44e162d11f9b8f00",
       "proxy": false,
       "deploymentTxn": "0x977f7307df758c44eae777231efb9daf5335c0c95082803c076b1011b2a6d2de",
-      "timestamp": 1748029284,
+      "timestamp": 1748029284000,
       "commitHash": "0a52cd5"
     },
     "NonfungiblePositionManager": {
       "address": "0xB7F724d6dDDFd008eFf5cc2834edDE5F9eF0d075",
       "proxy": false,
       "deploymentTxn": "0xc98d7e5c9fbd2abf9eef69f9f15041c83f5571a974c49c72f443c1ac0dd25c1b",
-      "timestamp": 1727992431
+      "timestamp": 1727992431000
     },
     "UniswapV3Factory": {
       "address": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
       "proxy": false,
       "deploymentTxn": "GENESIS_1f98431c8ad98523631ae4a59f267346ea31f984",
-      "timestamp": 1726852429
+      "timestamp": 1726852429000
     },
     "UniswapV2Factory": {
       "address": "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
       "proxy": false,
       "deploymentTxn": "GENESIS_5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
-      "timestamp": 1726852429
+      "timestamp": 1726852429000
     },
     "ERC7914Detector": {
       "address": "0xc470458fc6a7e43471b31e6a2eb2612215a7102e",
       "proxy": false,
       "deploymentTxn": "0x79223e459e374a931b5cf32f82860ac3980306e7e23a4d3004ad974a3aee1ab4",
-      "timestamp": 1756328710,
+      "timestamp": 1756328710000,
       "commitHash": "320811c"
+    },
+    "SwapProxy": {
+      "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+      "proxy": false,
+      "deploymentTxn": "0x38d91a2a6fb78b9d48c19cf2f07e7455b30815a46a8561496a0c2bd757b11260",
+      "timestamp": 1780512166000,
+      "commitHash": "484b405"
+    },
+    "ReservesLens": {
+      "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+      "proxy": false,
+      "deploymentTxn": "0x64f1fb1adc205dd4cf34a4e8cd16ef1fb6af0bddd39163f94ceb915d3ea1fbbd",
+      "timestamp": 1783981690000,
+      "commitHash": "b08eb66"
     }
   },
   "history": [
+    {
+      "contracts": {
+        "SwapProxy": {
+          "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+          "proxy": false,
+          "deploymentTxn": "0x38d91a2a6fb78b9d48c19cf2f07e7455b30815a46a8561496a0c2bd757b11260",
+          "initcodeHash": "342d83f4d7400dd603e2a6829db9cb032e7f62a2dda94746f2acd4e7e881bb2f",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1780512166000,
+      "commitHash": "484b405"
+    },
     {
       "contracts": {
         "UniversalRouter": {
@@ -173,7 +199,7 @@
           }
         }
       },
-      "timestamp": 1756328710,
+      "timestamp": 1756328710000,
       "commitHash": "320811c"
     },
     {
@@ -187,7 +213,7 @@
           }
         }
       },
-      "timestamp": 1748029284,
+      "timestamp": 1748029284000,
       "commitHash": "0a52cd5"
     },
     {
@@ -204,7 +230,7 @@
           }
         }
       },
-      "timestamp": 1739539063,
+      "timestamp": 1739539063000,
       "commitHash": "a896bb6"
     },
     {
@@ -230,7 +256,7 @@
           }
         }
       },
-      "timestamp": 1739218927,
+      "timestamp": 1739218927000,
       "commitHash": "3ad8685"
     },
     {
@@ -329,7 +355,7 @@
           }
         }
       },
-      "timestamp": 1737578658,
+      "timestamp": 1737578658000,
       "commitHash": "77d52a7"
     },
     {
@@ -348,7 +374,7 @@
           }
         }
       },
-      "timestamp": 1727992456
+      "timestamp": 1727992456000
     },
     {
       "contracts": {
@@ -364,7 +390,7 @@
           }
         }
       },
-      "timestamp": 1727992450
+      "timestamp": 1727992450000
     },
     {
       "contracts": {
@@ -381,7 +407,7 @@
           }
         }
       },
-      "timestamp": 1727992437
+      "timestamp": 1727992437000
     },
     {
       "contracts": {
@@ -398,7 +424,7 @@
           }
         }
       },
-      "timestamp": 1727992431
+      "timestamp": 1727992431000
     },
     {
       "contracts": {
@@ -411,7 +437,7 @@
           }
         }
       },
-      "timestamp": 1727815571
+      "timestamp": 1727815571000
     },
     {
       "contracts": {
@@ -424,7 +450,7 @@
           }
         }
       },
-      "timestamp": 1727815558
+      "timestamp": 1727815558000
     },
     {
       "contracts": {
@@ -437,7 +463,7 @@
           }
         }
       },
-      "timestamp": 1726852429
+      "timestamp": 1726852429000
     },
     {
       "contracts": {
@@ -450,7 +476,96 @@
           }
         }
       },
-      "timestamp": 1726852429
+      "timestamp": 1726852429000
+    },
+    {
+      "contracts": {
+        "ReservesLens": {
+          "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+          "proxy": false,
+          "deploymentTxn": "0x64f1fb1adc205dd4cf34a4e8cd16ef1fb6af0bddd39163f94ceb915d3ea1fbbd",
+          "initcodeHash": "6c7ca10687a2f929c8c16fa6323306255526ef96fb820be2822bb7631af873f8",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1783981690000,
+      "commitHash": "b08eb66"
+    },
+    {
+      "timestamp": 1793737644000,
+      "contracts": {
+        "PoolManager": {
+          "address": "0x00b036b58a818b1bc34d502d3fe730db729e62ac",
+          "proxy": false,
+          "deploymentTxn": "0xedf798170abac5e1bf0a4a3b3ec6ad846a43b53316d2bf34a0f4207c962ed10d",
+          "input": {
+            "constructor": {
+              "initialOwner": "0x5b73C5498c1E3b4dbA84de0F1833c4a029d90519"
+            }
+          },
+          "note": "Pre-existing deployment (2024-12-11, deployer 0x7024cc7e60D6560f0B5877DA2bb921FCbF1f4375) that sdk-core and the developer docs publish for Unichain Sepolia; registered without a new broadcast and replaces the PoolManager 0x9cb26a7183b2f4515945dc52cb4195b0d2d06c95 stack as latest."
+        },
+        "PositionDescriptor": {
+          "address": "0x4df053553a53d976f82fbcf2a5c7a343e4eb84fa",
+          "proxy": false,
+          "deploymentTxn": "0x24a288750f4195b78df74e96108d9c9deab618a7cce5c01569c3fbcc712675be",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC",
+              "_wrappedNative": "0x4200000000000000000000000000000000000006",
+              "_nativeCurrencyLabel": "ETH"
+            }
+          },
+          "note": "Pre-existing deployment (2024-12-11, CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, deployer 0x7024cc7e60D6560f0B5877DA2bb921FCbF1f4375) that sdk-core and the developer docs publish for Unichain Sepolia; registered without a new broadcast and replaces the PoolManager 0x9cb26a7183b2f4515945dc52cb4195b0d2d06c95 stack as latest."
+        },
+        "PositionManager": {
+          "address": "0xf969aee60879c54baaed9f3ed26147db216fd664",
+          "proxy": false,
+          "deploymentTxn": "0x5ca7582035697c5c7dbd398315ad9fafeddcbad64cf298c7eb8ba3408ec5e5ab",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "300000",
+              "_tokenDescriptor": "0x4DF053553A53d976f82FBCF2A5C7A343e4eB84fA",
+              "_weth9": "0x4200000000000000000000000000000000000006"
+            }
+          },
+          "note": "Pre-existing deployment (2024-12-11, CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, deployer 0x7024cc7e60D6560f0B5877DA2bb921FCbF1f4375) that sdk-core and the developer docs publish for Unichain Sepolia; registered without a new broadcast and replaces the PoolManager 0x9cb26a7183b2f4515945dc52cb4195b0d2d06c95 stack as latest."
+        },
+        "StateView": {
+          "address": "0xc199f1072a74d4e905aba1a84d9a45e2546b6222",
+          "proxy": false,
+          "deploymentTxn": "0xe7600bafed08a3571fe77d38a840efa78e493787511929a88f86bb7b225cec00",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC"
+            }
+          },
+          "note": "Pre-existing deployment (2024-12-11, CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, deployer 0x7024cc7e60D6560f0B5877DA2bb921FCbF1f4375) that sdk-core and the developer docs publish for Unichain Sepolia; registered without a new broadcast and replaces the PoolManager 0x9cb26a7183b2f4515945dc52cb4195b0d2d06c95 stack as latest."
+        }
+      }
+    },
+    {
+      "timestamp": 1793738113000,
+      "contracts": {
+        "V4Quoter": {
+          "address": "0x572B9cDBcd8c2b8F3Fe849B9d250F35284455d7f",
+          "proxy": false,
+          "deploymentTxn": "0x8f2ef97009df29936c15c4a71a497921941dfb8bc4ab52207c4ec26be2219efb",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x00B036B58a818B1BC34d502D3fE730Db729e62AC"
+            }
+          },
+          "commitHash": "143ebc1",
+          "note": "CREATE2 salt 0 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, deployed with Ignite (run a1535eb5) from Uniswap/contracts 143ebc1; implements msgSender()."
+        }
+      }
     }
   ]
 }

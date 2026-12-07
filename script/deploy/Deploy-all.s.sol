@@ -5,6 +5,10 @@ import {IPermit2, Permit2Deployer} from '../../src/briefcase/deployers/permit2/P
 
 import {SwapRouter02Deployer} from '../../src/briefcase/deployers/swap-router-contracts/SwapRouter02Deployer.sol';
 
+import {
+    UniversalRouter2_0Deployer
+} from '../../src/briefcase/deployers/universal-router-2_0/UniversalRouter2_0Deployer.sol';
+import {SwapProxyDeployer} from '../../src/briefcase/deployers/universal-router/SwapProxyDeployer.sol';
 import {UniversalRouterDeployer} from '../../src/briefcase/deployers/universal-router/UniversalRouterDeployer.sol';
 
 import {MixedRouteQuoterV2Deployer} from '../../src/briefcase/deployers/mixed-quoter/MixedRouteQuoterV2Deployer.sol';
@@ -39,15 +43,28 @@ import {
 
 import {PoolManagerDeployer} from '../../src/briefcase/deployers/v4-core/PoolManagerDeployer.sol';
 
+import {PermissionedHooksDeployer} from '../../src/briefcase/deployers/v4-hooks-public/PermissionedHooksDeployer.sol';
+import {
+    PermissionedPositionManagerDeployer
+} from '../../src/briefcase/deployers/v4-periphery/PermissionedPositionManagerDeployer.sol';
+import {
+    PermissionsAdapterFactoryDeployer
+} from '../../src/briefcase/deployers/v4-periphery/PermissionsAdapterFactoryDeployer.sol';
 import {PositionDescriptorDeployer} from '../../src/briefcase/deployers/v4-periphery/PositionDescriptorDeployer.sol';
 import {PositionManagerDeployer} from '../../src/briefcase/deployers/v4-periphery/PositionManagerDeployer.sol';
+import {Hooks} from '../../src/briefcase/protocols/v4-core/libraries/Hooks.sol';
+import {HookMiner} from '../../src/briefcase/protocols/v4-hooks-public/utils/HookMiner.sol';
 
 import {CaliburEntryDeployer} from '../../src/briefcase/deployers/calibur/CaliburEntryDeployer.sol';
+import {
+    UnsupportedProtocolDeployer
+} from '../../src/briefcase/deployers/universal-router/UnsupportedProtocolDeployer.sol';
+import {WETHHookDeployer} from '../../src/briefcase/deployers/v4-hooks-public/WETHHookDeployer.sol';
+import {WstETHHookDeployer} from '../../src/briefcase/deployers/v4-hooks-public/WstETHHookDeployer.sol';
+import {WstETHRoutingHookDeployer} from '../../src/briefcase/deployers/v4-hooks-public/WstETHRoutingHookDeployer.sol';
+import {ReservesLensDeployer} from '../../src/briefcase/deployers/v4-periphery/ReservesLensDeployer.sol';
 import {StateViewDeployer} from '../../src/briefcase/deployers/v4-periphery/StateViewDeployer.sol';
 import {V4QuoterDeployer} from '../../src/briefcase/deployers/v4-periphery/V4QuoterDeployer.sol';
-import {WETHHookDeployer} from '../../src/briefcase/deployers/v4-periphery/WETHHookDeployer.sol';
-import {WstETHHookDeployer} from '../../src/briefcase/deployers/v4-periphery/WstETHHookDeployer.sol';
-import {WstETHRoutingHookDeployer} from '../../src/briefcase/deployers/v4-periphery/WstETHRoutingHookDeployer.sol';
 
 import {Script, console2 as console, stdJson} from 'forge-std/Script.sol';
 import {VmSafe} from 'forge-std/Vm.sol';
@@ -64,13 +81,18 @@ contract Deploy is Script {
     address nonfungiblePositionManager;
     address poolManager;
     address positionManager;
+    address permissionsAdapterFactory;
+    address permissionedPositionManager;
     address universalRouter;
+    address universalRouter2_0;
     address calibur;
 
     function run() public {
         config = vm.readFile(string.concat('./script/deploy/tasks/', vm.toString(block.chainid), '/task-pending.json'));
 
         vm.startBroadcast();
+
+        deployUnsupportedProtocol();
 
         deployPermit2();
 
@@ -90,6 +112,10 @@ contract Deploy is Script {
 
         deployUniversalRouter();
 
+        deployUniversalRouter2_0();
+
+        deploySwapProxy();
+
         deployCalibur();
 
         deployUtilsContracts();
@@ -103,6 +129,29 @@ contract Deploy is Script {
             );
             vm.writeFile(output_filename, config);
         }
+    }
+
+    function deployUnsupportedProtocol() private {
+        if (!config.readBoolOr('.protocols.unsupported-protocol.deploy', false)) return;
+        console.log('deploying Unsupported Protocol');
+        UnsupportedProtocolDeployer.deploy();
+    }
+
+    /// @dev SwapProxy is its own single-contract protocol (like Permit2): it deploys to a fixed
+    ///      canonical CREATE2 address via the deterministic factory using a frozen initcode, gated and
+    ///      deployed independently of the universal-router protocol (which deploys UR unconditionally).
+    ///      See SwapProxyDeployer for why the initcode is frozen rather than regenerated.
+    function deploySwapProxy() private {
+        if (!config.readBoolOr('.protocols.swap-proxy.deploy', false)) return;
+
+        address deterministicProxy = 0x4e59b44847b379578588920cA78FbF26c0B4956C;
+        bytes32 salt = config.readBytes32('.protocols.swap-proxy.contracts.SwapProxy.params.salt.value');
+        console.log('deploying SwapProxy');
+        (bool result,) = deterministicProxy.call(abi.encodePacked(salt, SwapProxyDeployer.initcode()));
+        require(result, 'Failed to deploy SwapProxy');
+        address computedAddress =
+            computeAddress(deterministicProxy, salt, keccak256(abi.encodePacked(SwapProxyDeployer.initcode())));
+        console.log('Computed SwapProxy address:', computedAddress);
     }
 
     function deployV2Contracts() private {
@@ -233,6 +282,11 @@ contract Deploy is Script {
         bool deployPositionManager = config.readBoolOr('.protocols.v4.contracts.PositionManager.deploy', false);
         bool deployV4Quoter = config.readBoolOr('.protocols.v4.contracts.V4Quoter.deploy', false);
         bool deployStateView = config.readBoolOr('.protocols.v4.contracts.StateView.deploy', false);
+        bool deployReservesLens = config.readBoolOr('.protocols.v4.contracts.ReservesLens.deploy', false);
+        bool deployPermissionsAdapterFactory =
+            config.readBoolOr('.protocols.v4.contracts.PermissionsAdapterFactory.deploy', false);
+        bool deployPermissionedPositionManager =
+            config.readBoolOr('.protocols.v4.contracts.PermissionedPositionManager.deploy', false);
 
         address positionDescriptor;
 
@@ -295,6 +349,53 @@ contract Deploy is Script {
             console.log('deploying State View');
             StateViewDeployer.deploy(poolManager);
         }
+
+        if (deployReservesLens) {
+            // ReservesLens is constructor-free: the PoolManager is passed per call, so its bytecode is
+            // identical on every chain and it deploys to a fixed canonical CREATE2 address via the
+            // deterministic factory (see ReservesLensDeployer / DeployReservesLens salt).
+            bytes32 salt = config.readBytes32('.protocols.v4.contracts.ReservesLens.params.salt.value');
+            console.log('deploying Reserves Lens');
+            ReservesLensDeployer.deploy(salt);
+        }
+
+        if (deployPermissionsAdapterFactory) {
+            if (!deployPoolManager) {
+                poolManager = config.readAddress('.protocols.v4.contracts.PoolManager.address');
+            }
+            console.log('deploying Permissions Adapter Factory');
+            permissionsAdapterFactory = PermissionsAdapterFactoryDeployer.deploy(poolManager);
+        }
+
+        if (deployPermissionedPositionManager) {
+            if (!deployPoolManager) {
+                poolManager = config.readAddress('.protocols.v4.contracts.PoolManager.address');
+            }
+            if (permit2 == address(0)) {
+                permit2 = config.readAddress('.protocols.permit2.contracts.Permit2.address');
+            }
+            uint256 unsubscribeGasLimit =
+                config.readUint('.protocols.v4.contracts.PermissionedPositionManager.params.unsubscribeGasLimit.value');
+            if (!deployPositionDescriptor) {
+                positionDescriptor = config.readAddress('.protocols.v4.contracts.PositionDescriptor.address');
+            }
+            if (!deployPermissionsAdapterFactory) {
+                permissionsAdapterFactory =
+                    config.readAddress('.protocols.v4.contracts.PermissionsAdapterFactory.address');
+            }
+            uint256 deliveryGasLimit =
+                config.readUint('.protocols.v4.contracts.PermissionedPositionManager.params.deliveryGasLimit.value');
+            console.log('deploying Permissioned Position Manager');
+            permissionedPositionManager = PermissionedPositionManagerDeployer.deploy(
+                poolManager,
+                permit2,
+                unsubscribeGasLimit,
+                positionDescriptor,
+                weth(),
+                permissionsAdapterFactory,
+                deliveryGasLimit
+            );
+        }
     }
 
     function deployV4Hooks() private {
@@ -302,6 +403,7 @@ contract Deploy is Script {
         bool deployWETHHook = config.readBoolOr('.protocols.hooks.contracts.WETHHook.deploy', false);
         bool deployWstETHHook = config.readBoolOr('.protocols.hooks.contracts.WstETHHook.deploy', false);
         bool deployWstETHRoutingHook = config.readBoolOr('.protocols.hooks.contracts.WstETHRoutingHook.deploy', false);
+        bool deployPermissionedHooks = config.readBoolOr('.protocols.hooks.contracts.PermissionedHooks.deploy', false);
 
         if (poolManager == address(0)) {
             poolManager = config.readAddress('.protocols.v4.contracts.PoolManager.address');
@@ -320,6 +422,24 @@ contract Deploy is Script {
             bytes32 salt = config.readBytes32('.protocols.hooks.contracts.WstETHRoutingHook.params.salt.value');
             address wsteth = config.readAddress('.protocols.hooks.contracts.WstETHRoutingHook.params.wstETH.value');
             WstETHRoutingHookDeployer.deploy(poolManager, wsteth, salt);
+        }
+        if (deployPermissionedHooks) {
+            if (permissionsAdapterFactory == address(0)) {
+                permissionsAdapterFactory =
+                    config.readAddress('.protocols.v4.contracts.PermissionsAdapterFactory.address');
+            }
+            uint160 flags = uint160(
+                Hooks.BEFORE_INITIALIZE_FLAG | Hooks.BEFORE_ADD_LIQUIDITY_FLAG | Hooks.BEFORE_SWAP_FLAG
+                    | Hooks.AFTER_SWAP_FLAG
+            );
+            (, bytes32 salt) = HookMiner.find(
+                0x4e59b44847b379578588920cA78FbF26c0B4956C,
+                flags,
+                PermissionedHooksDeployer.initcode(),
+                abi.encode(poolManager, permissionsAdapterFactory)
+            );
+            console.log('deploying Permissioned Hooks');
+            PermissionedHooksDeployer.deploy(poolManager, permissionsAdapterFactory, salt);
         }
     }
 
@@ -464,6 +584,9 @@ contract Deploy is Script {
         }
         address acrossSpokePool =
             config.readAddress('.protocols.universal-router.contracts.UniversalRouter.params.acrossSpokePool.value');
+        if (permissionsAdapterFactory == address(0)) {
+            permissionsAdapterFactory = config.readAddress('.protocols.v4.contracts.PermissionsAdapterFactory.address');
+        }
         console.log('deploying Universal Router');
         universalRouter = address(
             UniversalRouterDeployer.deploy(
@@ -476,7 +599,52 @@ contract Deploy is Script {
                 poolManager,
                 nonfungiblePositionManager,
                 positionManager,
-                acrossSpokePool
+                acrossSpokePool,
+                permissionsAdapterFactory
+            )
+        );
+    }
+
+    function deployUniversalRouter2_0() private {
+        if (!config.readBoolOr('.protocols.universal-router-2_0.deploy', false)) return;
+
+        if (permit2 == address(0)) {
+            permit2 = config.readAddress('.protocols.permit2.contracts.Permit2.address');
+        }
+        if (v2Factory == address(0)) {
+            v2Factory = config.readAddress('.protocols.v2.contracts.UniswapV2Factory.address');
+        }
+        if (v3Factory == address(0)) {
+            v3Factory = config.readAddress('.protocols.v3.contracts.UniswapV3Factory.address');
+        }
+        bytes32 v2PairInitCodeHash = config.readBytes32(
+            '.protocols.universal-router-2_0.contracts.UniversalRouter.params.v2PairInitCodeHash.value'
+        );
+        bytes32 v3PoolInitCodeHash = config.readBytes32(
+            '.protocols.universal-router-2_0.contracts.UniversalRouter.params.v3PoolInitCodeHash.value'
+        );
+        if (poolManager == address(0)) {
+            poolManager = config.readAddress('.protocols.v4.contracts.PoolManager.address');
+        }
+        if (nonfungiblePositionManager == address(0)) {
+            nonfungiblePositionManager =
+                config.readAddress('.protocols.v3.contracts.NonfungiblePositionManager.address');
+        }
+        if (positionManager == address(0)) {
+            positionManager = config.readAddress('.protocols.v4.contracts.PositionManager.address');
+        }
+        console.log('deploying Universal Router 2.0');
+        universalRouter2_0 = address(
+            UniversalRouter2_0Deployer.deploy(
+                permit2,
+                weth(),
+                v2Factory,
+                v3Factory,
+                v2PairInitCodeHash,
+                v3PoolInitCodeHash,
+                poolManager,
+                nonfungiblePositionManager,
+                positionManager
             )
         );
     }

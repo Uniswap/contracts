@@ -124,11 +124,20 @@
       "commitHash": "9874be3"
     },
     "UniversalRouter": {
-      "address": "0xbc2a036e5027b9ae57bba847ef88e1b14823f7b1",
+      "address": "0xa6CE4F10d83dBdDAc17E68e1837ca9cE6a1b596e",
       "proxy": false,
-      "deploymentTxn": "0xccf467c3c20e45ba72c4d092272db1d214140bd1d2004865e2cb954e213fd8c2",
-      "timestamp": 1763599362037,
-      "commitHash": "7d170b7"
+      "deploymentTxn": "0x504553ccb5e1a3a64eb9b45378e5553dc25280a671ebd67fe0521fb038eceaea",
+      "initcodeHash": "86399327f1fec8ee69c3d9981fcdfbc6964caa020f9cc3b935c67a6dcd6b6236",
+      "timestamp": 1789683228000,
+      "commitHash": "802fe4c"
+    },
+    "UniversalRouter#v2.1.2": {
+      "address": "0xa6CE4F10d83dBdDAc17E68e1837ca9cE6a1b596e",
+      "proxy": false,
+      "deploymentTxn": "0x504553ccb5e1a3a64eb9b45378e5553dc25280a671ebd67fe0521fb038eceaea",
+      "initcodeHash": "86399327f1fec8ee69c3d9981fcdfbc6964caa020f9cc3b935c67a6dcd6b6236",
+      "timestamp": 1789683228000,
+      "commitHash": "802fe4c"
     },
     "FeeOnTransferDetector": {
       "address": "0x5c834b6cac4173bfe288c5722a38e04b9e366e30",
@@ -164,9 +173,40 @@
       "deploymentTxn": "0xf7d33e2d187de2fb75db98198c1e840d5ac7394cd3a756524699710bf3575e06",
       "timestamp": 1763074970811,
       "commitHash": "efab318"
+    },
+    "SwapProxy": {
+      "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+      "proxy": false,
+      "deploymentTxn": "0x67236b1ce4125229595d30424e08b9c63885894be4f9a5a9516c69cf1b61df63",
+      "timestamp": 1780520023000,
+      "commitHash": "2899307"
+    },
+    "ReservesLens": {
+      "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+      "proxy": false,
+      "deploymentTxn": "0x93702c8c6bc3fd6e97363527a5062b6fb6b94f3c0a07f12894aeee0277339ff9",
+      "timestamp": 1783981966000,
+      "commitHash": "b08eb66"
     }
   },
   "history": [
+    {
+      "contracts": {
+        "SwapProxy": {
+          "address": "0x0000000085E102724e78eCd2F45DC9cA239Affad",
+          "proxy": false,
+          "deploymentTxn": "0x67236b1ce4125229595d30424e08b9c63885894be4f9a5a9516c69cf1b61df63",
+          "initcodeHash": "342d83f4d7400dd603e2a6829db9cb032e7f62a2dda94746f2acd4e7e881bb2f",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1780520023000,
+      "commitHash": "2899307"
+    },
     {
       "contracts": {
         "UniversalRouter": {
@@ -465,6 +505,23 @@
       },
       "timestamp": 1760583540166,
       "commitHash": "9874be3"
+    },
+    {
+      "contracts": {
+        "ReservesLens": {
+          "address": "0x0000001b173C3bbF3984D417d8614E3eed34865B",
+          "proxy": false,
+          "deploymentTxn": "0x93702c8c6bc3fd6e97363527a5062b6fb6b94f3c0a07f12894aeee0277339ff9",
+          "initcodeHash": "6c7ca10687a2f929c8c16fa6323306255526ef96fb820be2822bb7631af873f8",
+          "input": {
+            "constructor": {
+              "params": {}
+            }
+          }
+        }
+      },
+      "timestamp": 1783981966000,
+      "commitHash": "b08eb66"
     }
   ]
 }
