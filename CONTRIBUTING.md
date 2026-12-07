@@ -283,6 +283,8 @@ When creating a deployment config, use the following guidance for common paramet
 | `unsubscribeGasLimit`            | 300000 (typical)                                                                                             |
 | `Across`                         | Across Spokepool contract address for the chain, or `UnsupportedProtocol` address if Across is not available |
 
+The `unsubscribeGasLimit` is 300000 for all chains except Ethereum, where 150000 was used.
+
 ### What to deploy
 
 - Deploy all contracts **except v4 hooks** for initial chain deployments
@@ -292,6 +294,13 @@ When creating a deployment config, use the following guidance for common paramet
 ### Verification
 
 Obtain an API key for the chain's block explorer to enable automatic contract verification during deployment.
+
+The `deploy-cli` supports the following explorer types for verification:
+
+- Etherscan (API v2)
+- Blockscout
+- Sourcify
+- OKLink
 
 ## Deploying
 
