@@ -33,13 +33,13 @@
             "origin": "repo",
             "repo": {
                 "url": "https://github.com/Uniswap/v4-periphery",
-                "commit": "9969eec44cfdf07e24b41de47f40276a58401976"
+                "commit": "1e1d8e9a8cc18ff82c88754e02f7740e83f11b73"
             },
             "frameworkId": "foundry",
             "sourcePath": "src/hooks/permissionedPools/PermissionedPositionManager.sol",
             "contractName": "PermissionedPositionManager",
             "artifactPath": "foundry-out/PermissionedPositionManager.sol/PermissionedPositionManager.json",
-            "artifactHash": "492ad0226b93e31fa49404c3cec03c2d8c03db3bdbe41bbd83769e2bba20f60d"
+            "artifactHash": "e3ca7486ea70df102057400c31e0db2126437a45d2638c761d64453204c49a2c"
         },
         {
             "id": "permissioned-hooks",
