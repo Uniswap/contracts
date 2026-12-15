@@ -220,12 +220,12 @@
       "commitHash": "b08eb66"
     },
     "PermissionedPositionManager": {
-      "address": "0x003aa18c6e682db80cf4aa17261ccbffd28690ce",
+      "address": "0xdc264714f68d84cf29bc605589405e78bdbe7c9f",
       "proxy": false,
-      "deploymentTxn": "0x7c2bd4f1eca18b5cf3da5891dac4b0f682300b2e7ee2dc4b655a930ebbd60bf7",
-      "initcodeHash": "4996be78df66682363fc05578676e6db55b4a17030b3d940cb7753584f297ab4",
-      "timestamp": 1790198251000,
-      "commitHash": "9969eec"
+      "deploymentTxn": "0xc2659aa67ff5851a6358d4c220bae2c8d047057ac0ee8ab4d126aab65332fb27",
+      "initcodeHash": "503800384562844f2f4caf65f6a697845eafc74c0db6c603253b02c2f2203b22",
+      "timestamp": 1797368405000,
+      "commitHash": "1e1d8e9"
     },
     "PermissionedHooks": {
       "address": "0x3c5903cea9f15e1e59758c8f9267d39c16ea28c0",
@@ -237,6 +237,29 @@
     }
   },
   "history": [
+    {
+      "timestamp": 1797368405000,
+      "commitHash": "1e1d8e9",
+      "contracts": {
+        "PermissionedPositionManager#50380038": {
+          "address": "0xdc264714f68d84cf29bc605589405e78bdbe7c9f",
+          "proxy": false,
+          "deploymentTxn": "0xc2659aa67ff5851a6358d4c220bae2c8d047057ac0ee8ab4d126aab65332fb27",
+          "initcodeHash": "503800384562844f2f4caf65f6a697845eafc74c0db6c603253b02c2f2203b22",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "2000000",
+              "_tokenDescriptor": "0x42e3cCD9B7f67B5B2Ee0c12074B84cCF2a8E7f36",
+              "_weth9": "0x4200000000000000000000000000000000000006",
+              "_permissionsAdapterFactory": "0xABfb859E6c3324fE522bFbB19CB41345003ceD65",
+              "_deliveryGasLimit": "2000000"
+            }
+          }
+        }
+      }
+    },
     {
       "contracts": {
         "UniversalRouter#v2.2": {
