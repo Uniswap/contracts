@@ -84,8 +84,11 @@ compilation_restrictions = [
   { paths = "src/pkgs/v4-periphery/src/hooks/permissionedPools/PermissionedPositionManager.sol", version = "=0.8.26", optimizer_runs = 500 },
   { paths = "src/pkgs/v4-periphery/src/hooks/permissionedPools/PermissionsAdapterFactory.sol", version = "=0.8.26", optimizer_runs = 44444444, via_ir = true, evm_version = "cancun" },
   { paths = "src/pkgs/v4-periphery/src/lens/**", version = "=0.8.26", optimizer_runs = 44444444 },
-  # MarginRouter needs via-IR (stack too deep otherwise); 1500 runs matches the "margin" profile in v4-periphery's own foundry.toml
+  # margin trading, same settings as v4-periphery's own foundry.toml: MarginRouter on its "margin" profile (via-IR is
+  # required, it is stack too deep otherwise), the account and lending adapters on its default profile.
+  # MarginAccountFactory is abstract and imported by MarginRouter, so it follows MarginRouter's settings
   { paths = "src/pkgs/v4-periphery/src/MarginRouter.sol", version = "=0.8.26", optimizer_runs = 1500, via_ir = true, evm_version = "cancun" },
+  { paths = "src/pkgs/v4-periphery/src/{MarginAccount,MorphoLendingAdapter,AaveLendingAdapter,AaveV4LendingAdapter,CompoundV3LendingAdapter}.sol", version = "=0.8.26", optimizer_runs = 44444444, via_ir = true, evm_version = "cancun" },
   # v4-hooks-public (only permissioned-pools is in scope; aggregator-hooks are 0.8.29 and out of scope)
   { paths = "src/pkgs/v4-hooks-public/src/permissioned-pools/**", version = "=0.8.26", optimizer_runs = 44444444, via_ir = false, evm_version = "cancun" },
   { paths = "src/pkgs/v4-hooks-public/src/WETHHook.sol", version = "=0.8.26", optimizer_runs = 44444444, via_ir = true, evm_version = "cancun" },
