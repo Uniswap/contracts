@@ -231,7 +231,8 @@
       "deploymentTxn": "0x42ebe76ba3f69270b9ac83030365b261f85fb65693347ba578f78302286f2f89",
       "initcodeHash": "468b429f6d56bb7797d5a832b7a6ebd91b4531cedca35f5b92b847155ca3e62d",
       "timestamp": 1797368402000,
-      "commitHash": "1e1d8e9"
+      "commitHash": "1e1d8e9",
+      "note": "Ignite deploy run on 2026-12-15 from v4-periphery 1e1d8e9 (contracts#186)"
     },
     "PermissionedHooks": {
       "address": "0x7ae9d25f90d2592bb7cb09acbee10be912a028c0",
@@ -254,9 +255,10 @@
   "history": [
     {
       "timestamp": 1797368402000,
+      "note": "Ignite deploy run on 2026-12-15 from v4-periphery 1e1d8e9 (contracts#186)",
       "commitHash": "1e1d8e9",
       "contracts": {
-        "PermissionedPositionManager": {
+        "PermissionedPositionManager#468b429f": {
           "address": "0xf8f013d809241ffe053c86b189f4a7ea4dbd265e",
           "proxy": false,
           "deploymentTxn": "0x42ebe76ba3f69270b9ac83030365b261f85fb65693347ba578f78302286f2f89",
