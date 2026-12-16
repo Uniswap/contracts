@@ -40,6 +40,21 @@ FROZEN_DEPLOYERS: Dict[str, str] = {
         "deploy() uses the frozen legacyInitcode(); initcode() cannot be reproduced because "
         "solc 0.5.16 ignores bytecode_hash = none and its metadata hash depends on the checkout path"
     ),
+    # The three below hold the creation code of builds that are live. Their submodules track upstream,
+    # which has moved on to unreleased code, so regenerating would change what Deploy-all ships.
+    # To ship a newer build, remove the entry and regenerate the deployer in the same change.
+    "universal-router/UniversalRouterDeployer.sol": (
+        "holds the UniversalRouter 2.2.0 creation code (universal-router 64027f3), the build live as "
+        "UniversalRouter#v2.2; the pinned source is the 2.3.0 release branch"
+    ),
+    "v4-periphery/PositionManagerDeployer.sol": (
+        "holds the PositionManager creation code deployed to HyperEVM (v4-periphery 3245c3c); "
+        "the pinned source has later V4Router and resolver changes that are not deployed"
+    ),
+    "v4-periphery/V4QuoterDeployer.sol": (
+        "holds the creation code of the live msgSender-capable V4Quoter (v4-periphery 60cd938); "
+        "the pinned source has later V4Router changes that are not deployed"
+    ),
 }
 
 # --- Pre-compiled Regex Patterns ---
