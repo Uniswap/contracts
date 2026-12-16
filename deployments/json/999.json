@@ -237,12 +237,12 @@
       "note": "universal-router 2.1.2 (tag at 802fe4c, PR #515)"
     },
     "PermissionedPositionManager": {
-      "address": "0xbbbcc62853a5fa27b93d6bab3e6f7ce841e25df2",
+      "address": "0x204faca1764b154221e35c0d20abb3c525710498",
       "proxy": false,
-      "deploymentTxn": "0x689bc0ef6d8bb512c1b88e03d87745beda78f3368db60c9c45f86ae362f1d614",
-      "initcodeHash": "3b243df3749ec8f62ea3f31f9ad9cc9f3c5447a5e9881ad9d04425445e1e3340",
-      "timestamp": 1790195400000,
-      "commitHash": "9969eec"
+      "deploymentTxn": "0x423e8d675c99c265a670f8856d25c73c799bf2dc0a20495a49f8d79c05027478",
+      "initcodeHash": "ed28daa31de962770e85889b8b5c8f607c78b8ad1628bdede53cbc8bfb38a6c9",
+      "timestamp": 1797368460000,
+      "commitHash": "1e1d8e9"
     },
     "UniversalRouter#v2.2": {
       "address": "0xe783de89a7f0408687f051e3e6d0beb62719ebad",
@@ -263,6 +263,29 @@
     }
   },
   "history": [
+    {
+      "timestamp": 1797368460000,
+      "commitHash": "1e1d8e9",
+      "contracts": {
+        "PermissionedPositionManager#ed28daa3": {
+          "address": "0x204faca1764b154221e35c0d20abb3c525710498",
+          "proxy": false,
+          "deploymentTxn": "0x423e8d675c99c265a670f8856d25c73c799bf2dc0a20495a49f8d79c05027478",
+          "initcodeHash": "ed28daa31de962770e85889b8b5c8f607c78b8ad1628bdede53cbc8bfb38a6c9",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x12D4Fd9C5DeDd00ab8a0bCe2CF0167bbf94b6B1F",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "2000000",
+              "_tokenDescriptor": "0xfF0b85caDaC458D5aAcc22755e5107bfE31ED402",
+              "_weth9": "0x5555555555555555555555555555555555555555",
+              "_permissionsAdapterFactory": "0x8702463e73f74d0b6765aBceb314Ef07aCb92650",
+              "_deliveryGasLimit": "2000000"
+            }
+          }
+        }
+      }
+    },
     {
       "contracts": {
         "FeeCollector#8ef7879e": {

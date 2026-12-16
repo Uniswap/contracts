@@ -236,11 +236,12 @@
       "timestamp": 1786474295000
     },
     "PermissionedPositionManager": {
-      "address": "0xd7be746b6b29f6185a01013e944313e1704c971f",
+      "address": "0x3d7697cf188d397ec0ff70c13025dc868821d861",
       "proxy": false,
-      "deploymentTxn": "0xb09b30b817e5e6cba3deaf76bcf2f95fe3c01009f11e316ed564e04895e5a21b",
-      "initcodeHash": "cb38eb1a3fb1bd1fc5eeb9f22ca1b622d0815a27844dcc5b59e38140dc458a1a",
-      "timestamp": 1789760831000
+      "deploymentTxn": "0xc0c16775685581f2622a9af539bf1ae12c463771f8e5ae6c6fead7d80690547e",
+      "initcodeHash": "21075be42bd2a5b2d89c1b6b8b0589955a25abdea35cba849de3eb92fff28dec",
+      "timestamp": 1797368411000,
+      "commitHash": "1e1d8e9"
     },
     "PermissionedHooks": {
       "address": "0x499a724ab630549f14c995ec41a8e04fa3fd28c0",
@@ -265,6 +266,29 @@
     }
   },
   "history": [
+    {
+      "timestamp": 1797368411000,
+      "commitHash": "1e1d8e9",
+      "contracts": {
+        "PermissionedPositionManager#21075be4": {
+          "address": "0x3d7697cf188d397ec0ff70c13025dc868821d861",
+          "proxy": false,
+          "deploymentTxn": "0xc0c16775685581f2622a9af539bf1ae12c463771f8e5ae6c6fead7d80690547e",
+          "initcodeHash": "21075be42bd2a5b2d89c1b6b8b0589955a25abdea35cba849de3eb92fff28dec",
+          "input": {
+            "constructor": {
+              "_poolManager": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+              "_permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+              "_unsubscribeGasLimit": "2000000",
+              "_tokenDescriptor": "0xd1428Ba554F4C8450b763a0B2040A4935c63f06C",
+              "_weth9": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+              "_permissionsAdapterFactory": "0x7DA911490Ca4663E572eA9C8154f3CdEbCE16452",
+              "_deliveryGasLimit": "2000000"
+            }
+          }
+        }
+      }
+    },
     {
       "contracts": {
         "PermissionedPositionManager#cb38eb1a": {
