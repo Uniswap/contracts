@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import os
 import json
 import re
@@ -40,20 +41,38 @@ FROZEN_DEPLOYERS: Dict[str, str] = {
         "deploy() uses the frozen legacyInitcode(); initcode() cannot be reproduced because "
         "solc 0.5.16 ignores bytecode_hash = none and its metadata hash depends on the checkout path"
     ),
-    # The three below hold the creation code of builds that are live. Their submodules track upstream,
-    # which has moved on to unreleased code, so regenerating would change what Deploy-all ships.
-    # To ship a newer build, remove the entry and regenerate the deployer in the same change.
+    # The three below hold the creation code of builds that are deployed. Their submodules track
+    # upstream, which has moved on to code this repo has not deployed, so regenerating would change
+    # what Deploy-all ships. Each reason names the upstream commit and the contracts commit the
+    # creation code was generated at. To ship a newer build, remove the entry and its hash and
+    # regenerate the deployer in the same change.
     "universal-router/UniversalRouterDeployer.sol": (
-        "holds the UniversalRouter 2.2.0 creation code (universal-router 64027f3), the build live as "
-        "UniversalRouter#v2.2; the pinned source is the 2.3.0 release branch"
+        "holds the UniversalRouter 2.2.0 creation code (universal-router 64027f3, generated at "
+        "contracts a289d31), deployed as UniversalRouter#v2.2; the pinned source is the 2.3.0 release"
     ),
     "v4-periphery/PositionManagerDeployer.sol": (
-        "holds the PositionManager creation code deployed to HyperEVM (v4-periphery 3245c3c); "
-        "the pinned source has later V4Router and resolver changes that are not deployed"
+        "holds the PositionManager creation code deployed to HyperEVM and Elysium (v4-periphery "
+        "3245c3c, generated at contracts e59f730); the pinned source has later CalldataDecoder, "
+        "Actions and DeltaResolver changes that are not deployed"
     ),
     "v4-periphery/V4QuoterDeployer.sol": (
-        "holds the creation code of the live msgSender-capable V4Quoter (v4-periphery 60cd938); "
-        "the pinned source has later V4Router changes that are not deployed"
+        "holds the creation code of the deployed msgSender-capable V4Quoter (v4-periphery 444c526, "
+        "generated at contracts 64ba612); the pinned source has later V4Quoter and CalldataDecoder "
+        "changes that are not deployed"
+    ),
+}
+
+# sha256 of the creation code bytes each frozen deployer must hold, so --check still catches an
+# accidental edit to a deployer it does not compare against the build
+FROZEN_INITCODE_SHA256: Dict[str, str] = {
+    "universal-router/UniversalRouterDeployer.sol": (
+        "42ca2fda3ca248d4cef699fa1e26d961678e0933dafbf4fa1abfc08bb8a9e67f"
+    ),
+    "v4-periphery/PositionManagerDeployer.sol": (
+        "8c8ee9410640a75bd0d09231e32f54e6c2e86856ac7354b031ef45a4a43ea2bc"
+    ),
+    "v4-periphery/V4QuoterDeployer.sol": (
+        "29ffb53dab4ac40f76f726b061529f0f130790c2a4f44b810f27c6fb315bba4b"
     ),
 }
 
@@ -517,6 +536,18 @@ def describe_mismatch(current_function: str, expected_function: str) -> str:
     )
 
 
+def frozen_initcode_matches(sol_file_path: str, expected_sha256: str) -> bool:
+    """Whether the creation code in a frozen deployer's initcode() still hashes to the pinned value."""
+    initcode_hex = "".join(HEX_LITERAL_PATTERN.findall(read_initcode_function(sol_file_path)))
+    actual_sha256 = hashlib.sha256(bytes.fromhex(initcode_hex)).hexdigest()
+    if actual_sha256 != expected_sha256:
+        logging.error(
+            f"  - frozen initcode sha256 is {actual_sha256}, expected {expected_sha256}"
+        )
+        return False
+    return True
+
+
 def process_deployer_file(
     deployer_file_path: str, json_directory: str, check: bool = False
 ) -> bool:
@@ -616,10 +647,23 @@ def process_directory(
             if file.endswith(DEPLOYER_SUFFIX):
                 deployer_file_path = os.path.join(root, file)
                 relative_path = os.path.relpath(deployer_file_path, src_directory)
-                deployer_key = relative_path.replace(os.sep, "/")
+                # <package>/<name>Deployer.sol, so a run on one package directory still matches
+                deployer_key = "/".join(
+                    os.path.abspath(deployer_file_path).split(os.sep)[-2:]
+                )
                 skip_reason = FROZEN_DEPLOYERS.get(deployer_key)
                 if skip_reason:
                     logging.info(f"Skipping {relative_path}: {skip_reason}")
+                    expected_sha256 = FROZEN_INITCODE_SHA256.get(deployer_key)
+                    if expected_sha256 and not frozen_initcode_matches(
+                        deployer_file_path, expected_sha256
+                    ):
+                        error_count += 1
+                        error_files[relative_path] = (
+                            "frozen initcode differs from its pinned sha256 in "
+                            "FROZEN_INITCODE_SHA256; revert the edit, or to ship a new build "
+                            "remove the entry and regenerate"
+                        )
                     logging.info("-" * 60)
                     skipped_files.append(relative_path)
                     continue
