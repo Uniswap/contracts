@@ -98,6 +98,15 @@
       "deploymentTxn": "0x06994c67164248a8cd66a372d12bad5d1500130f0faff46f4b606960ecfd117f",
       "timestamp": 1792176386000,
       "commitHash": "143ebc1"
+    },
+    "PoolManager": {
+      "address": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85",
+      "proxy": false,
+      "deploymentTxn": "0x516b487077dc84b85aacbcd1ef809d4aa87c43c6116327bf8a5e2a1126c77e6b",
+      "initcodeHash": "2f0f6d6902768c2669544ae8716acf8b5afabae59aabe1951aa52369403632ea",
+      "timestamp": 1737558076000,
+      "commitHash": "ac5ac65",
+      "note": "v4 PoolManager (CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, salt 0)"
     }
   },
   "history": [
@@ -404,6 +413,24 @@
           "note": "CREATE, deployed with Ignite (run 15194478) from Uniswap/contracts 143ebc1; implements msgSender()."
         }
       }
+    },
+    {
+      "contracts": {
+        "PoolManager": {
+          "address": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85",
+          "proxy": false,
+          "deploymentTxn": "0x516b487077dc84b85aacbcd1ef809d4aa87c43c6116327bf8a5e2a1126c77e6b",
+          "initcodeHash": "2f0f6d6902768c2669544ae8716acf8b5afabae59aabe1951aa52369403632ea",
+          "input": {
+            "constructor": {
+              "initialOwner": "0xeB0BCf27D1Fb4b25e708fBB815c421Aeb51eA9fc"
+            }
+          }
+        }
+      },
+      "timestamp": 1737558076000,
+      "note": "v4 PoolManager (CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, salt 0)",
+      "commitHash": "ac5ac65"
     }
   ]
 }
