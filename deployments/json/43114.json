@@ -107,6 +107,15 @@
       "timestamp": 1737558076000,
       "commitHash": "ac5ac65",
       "note": "v4 PoolManager (CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, salt 0)"
+    },
+    "PermissionsAdapterFactory": {
+      "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+      "proxy": false,
+      "deploymentTxn": "0x06d6f75f528ef845b6de232a0e96ab03b23472dd17441a1b3cea9460d78597ca",
+      "initcodeHash": "d54c97a95c489229d15720ec4d448060f8403403c64a059f54399028768b77ae",
+      "timestamp": 1797447489000,
+      "commitHash": "9969eec",
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)"
     }
   },
   "history": [
@@ -431,6 +440,24 @@
       "timestamp": 1737558076000,
       "note": "v4 PoolManager (CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, salt 0)",
       "commitHash": "ac5ac65"
+    },
+    {
+      "contracts": {
+        "PermissionsAdapterFactory": {
+          "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+          "proxy": false,
+          "deploymentTxn": "0x06d6f75f528ef845b6de232a0e96ab03b23472dd17441a1b3cea9460d78597ca",
+          "initcodeHash": "d54c97a95c489229d15720ec4d448060f8403403c64a059f54399028768b77ae",
+          "input": {
+            "constructor": {
+              "poolManager": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85"
+            }
+          }
+        }
+      },
+      "timestamp": 1797447489000,
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)",
+      "commitHash": "9969eec"
     }
   ]
 }
