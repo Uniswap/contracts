@@ -328,6 +328,7 @@ contract Deploy is Script {
             if (!deployPositionDescriptor) {
                 positionDescriptor = config.readAddress('.protocols.v4.contracts.PositionDescriptor.address');
             }
+            // PositionManagerDeployer is frozen at the build named in FROZEN_DEPLOYERS in script/util/insert_initcode.py
             console.log('deploying Position Manager');
             positionManager = address(
                 PositionManagerDeployer.deploy(poolManager, permit2, unsubscribeGasLimit, positionDescriptor, weth())
@@ -338,6 +339,7 @@ contract Deploy is Script {
             if (!deployPoolManager) {
                 poolManager = config.readAddress('.protocols.v4.contracts.PoolManager.address');
             }
+            // V4QuoterDeployer is frozen at the build named in FROZEN_DEPLOYERS in script/util/insert_initcode.py
             console.log('deploying V4 Quoter');
             V4QuoterDeployer.deploy(poolManager);
         }
@@ -587,6 +589,7 @@ contract Deploy is Script {
         if (permissionsAdapterFactory == address(0)) {
             permissionsAdapterFactory = config.readAddress('.protocols.v4.contracts.PermissionsAdapterFactory.address');
         }
+        // UniversalRouterDeployer is frozen at 2.2.0, see FROZEN_DEPLOYERS in script/util/insert_initcode.py
         console.log('deploying Universal Router');
         universalRouter = address(
             UniversalRouterDeployer.deploy(
