@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Full Uniswap protocol (v2, v3, v4, routers, quoters, lenses) built from this repository. Per chain, enter: WETH9 wherever asked; the native currency label as bytes32 on both position descriptors; the v4 PositionManager unsubscribe gas limit; the UniversalRouter spokePool (the Across SpokePool, or the unsupported-protocol step where Across is absent); the deployer as v2 Factory feeToSetter, v3 Factory owner, PoolManager initial owner and both descriptor proxy owners (the handover workflow moves these roles to governance); and the FeeCollector owner and fee token, or exclude FeeCollector. The v2 Factory deploys from its legacy initcode so the pair init code hash stays canonical; enter the deployer as its feeToSetter. It and UniversalRouter use plain CREATE as on past chains; switch either to CREATE2 (salt) for a nonce-independent address. Later steps point at them. SwapProxy sends fixed CREATE2 calldata; if code already exists at its address, exclude that step.",
+    "description": "Full Uniswap protocol (v2, v3, v4, routers, quoters, lenses) from this repository. Permit2 is not deployed here: cast code 0x000000000022D473030F116dDEE9F6B43aC78BA3 first. Per chain, enter: WETH9 wherever asked; the native currency label as bytes32 on both position descriptors; the v4 PositionManager unsubscribe gas limit; the UniversalRouter spokePool (Across SpokePool, or the unsupported-protocol step without Across); the deployer as v2 Factory feeToSetter, v3 Factory owner, PoolManager initial owner and both descriptor proxy owners (the handover workflow moves these roles to governance); and the FeeCollector owner and fee token, or exclude FeeCollector. The v2 Factory deploys from legacy initcode so the pair init code hash stays canonical. It and UniversalRouter use plain CREATE as on past chains; switch either to CREATE2 (salt) for a nonce-independent address. Later steps point at them. SwapProxy sends fixed CREATE2 calldata; if code already exists at its address, exclude that step.",
     "sources": [
         {
             "id": "unsupported-protocol",
@@ -108,12 +108,16 @@
         },
         {
             "id": "transparent-proxy",
-            "origin": "contract-type",
+            "origin": "repo",
+            "repo": {
+                "url": "https://github.com/Uniswap/contracts",
+                "commit": "036160f74ad4477ae958772ee4b460d1e683a365"
+            },
+            "frameworkId": "foundry",
+            "sourcePath": "lib/openzeppelin-contracts/contracts/proxy/transparent/TransparentUpgradeableProxy.sol",
             "contractName": "TransparentUpgradeableProxy",
-            "pluginId": "oz-transparent",
-            "artifactKey": "proxy",
-            "versionLabel": "OpenZeppelin Contracts 5.3.0",
-            "contentHash": "dd218bb84e3757fde39c5e0c2471a814059b19f8a5da8f1fa366a4b1c32c2eb4"
+            "artifactPath": "out/TransparentUpgradeableProxy.sol/TransparentUpgradeableProxy.json",
+            "artifactHash": "a77547dd3060f157684ed50bbc7b0b4a3ef0bb8d728b230cecba6b8ec0a9ab8f"
         },
         {
             "id": "v3-position-manager",
@@ -513,12 +517,7 @@
                     }
                 },
                 "_data": "0x"
-            },
-            "wraps": {
-                "stepId": "v3-position-descriptor",
-                "contractTypePluginId": "oz-transparent"
-            },
-            "acknowledgeUninitialized": true
+            }
         },
         {
             "id": "v3-position-manager",
@@ -610,11 +609,6 @@
                 },
                 "_data": "0x"
             },
-            "wraps": {
-                "stepId": "v4-position-descriptor",
-                "contractTypePluginId": "oz-transparent"
-            },
-            "acknowledgeUninitialized": true,
             "strategy": {
                 "kind": "create2",
                 "salt": "0x0000000000000000000000000000000000000000000000000000000000000000"
@@ -856,10 +850,6 @@
         {
             "id": "foundry",
             "version": "1.0.0"
-        },
-        {
-            "id": "oz-transparent",
-            "version": "0.1.0"
         }
     ],
     "outputs": {
