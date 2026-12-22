@@ -1,0 +1,20 @@
+{
+    "_comment": "Contracts deployed outside Deploy-all on chain 1868, merged into deployments/json/1868.json by script/util/merge_extra_deploys.py: the PermissionsAdapterFactory deployed with Ignite from Uniswap/v4-periphery 9969eec, which cites that repository's commit.",
+    "base_commit": "ac5ac65",
+    "extra": [
+        {
+            "name": "PermissionsAdapterFactory",
+            "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+            "deploymentTxn": "0xeef2f9e6905fea1ffebdef3c25af5e092d7628ffd886ae4cb5c0d8266e801718",
+            "run": "v4-periphery PermissionsAdapterFactory (9969eec)",
+            "commitHash": "9969eec",
+            "repo": "Uniswap/v4-periphery",
+            "check": ["POOL_MANAGER()(address)", "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32"],
+            "input": {
+                "constructor": {
+                    "poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32"
+                }
+            }
+        }
+    ]
+}

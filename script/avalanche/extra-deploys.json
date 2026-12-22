@@ -1,0 +1,31 @@
+{
+    "_comment": "Contracts forge-chronicles never recorded on chain 43114, merged into deployments/json/43114.json by script/util/merge_extra_deploys.py: the v4 PoolManager, deployed through the deterministic CREATE2 factory (salt 0). Its creation code matches the Arbitrum (42161) PoolManager recorded at commit ac5ac65 byte for byte apart from the initialOwner constructor argument, so it cites that commit. Also the PermissionsAdapterFactory deployed with Ignite from Uniswap/v4-periphery 9969eec, which cites that repository's commit.",
+    "base_commit": "ac5ac65",
+    "extra": [
+        {
+            "name": "PoolManager",
+            "address": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85",
+            "deploymentTxn": "0x516b487077dc84b85aacbcd1ef809d4aa87c43c6116327bf8a5e2a1126c77e6b",
+            "run": "v4 PoolManager (CREATE2 via 0x4e59b44847b379578588920cA78FbF26c0B4956C, salt 0)",
+            "input": {
+                "constructor": {
+                    "initialOwner": "0xeB0BCf27D1Fb4b25e708fBB815c421Aeb51eA9fc"
+                }
+            }
+        },
+        {
+            "name": "PermissionsAdapterFactory",
+            "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+            "deploymentTxn": "0x06d6f75f528ef845b6de232a0e96ab03b23472dd17441a1b3cea9460d78597ca",
+            "run": "v4-periphery PermissionsAdapterFactory (9969eec)",
+            "commitHash": "9969eec",
+            "repo": "Uniswap/v4-periphery",
+            "check": ["POOL_MANAGER()(address)", "0x06380C0e0912312B5150364B9DC4542BA0DbBc85"],
+            "input": {
+                "constructor": {
+                    "poolManager": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85"
+                }
+            }
+        }
+    ]
+}

@@ -148,6 +148,15 @@
       "deploymentTxn": "0x884ff09cbefa36a604dd917dd3d458dbc8ac1ed662814690f1b9781a4cd09ffe",
       "timestamp": 1783981935000,
       "commitHash": "b08eb66"
+    },
+    "PermissionsAdapterFactory": {
+      "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+      "proxy": false,
+      "deploymentTxn": "0xeef2f9e6905fea1ffebdef3c25af5e092d7628ffd886ae4cb5c0d8266e801718",
+      "initcodeHash": "7142696fb9a728ee92ea9c4ef6623a8ec375d725ed22fa2ca001d3fda207cfba",
+      "timestamp": 1797447491000,
+      "commitHash": "9969eec",
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)"
     }
   },
   "history": [
@@ -502,6 +511,24 @@
           "note": "CREATE, deployed with Ignite (run 15194478) from Uniswap/contracts 143ebc1; implements msgSender()."
         }
       }
+    },
+    {
+      "contracts": {
+        "PermissionsAdapterFactory": {
+          "address": "0x7197e214c0b767cfb76fb734ab638e2c192f4e53",
+          "proxy": false,
+          "deploymentTxn": "0xeef2f9e6905fea1ffebdef3c25af5e092d7628ffd886ae4cb5c0d8266e801718",
+          "initcodeHash": "7142696fb9a728ee92ea9c4ef6623a8ec375d725ed22fa2ca001d3fda207cfba",
+          "input": {
+            "constructor": {
+              "poolManager": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32"
+            }
+          }
+        }
+      },
+      "timestamp": 1797447491000,
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)",
+      "commitHash": "9969eec"
     }
   ]
 }
