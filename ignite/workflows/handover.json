@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Moves the five Uniswap admin roles from the deployer to governance: v2 Factory feeToSetter, v3 Factory owner, PoolManager owner, and the owner of each position descriptor's ProxyAdmin. Each call targets an address book entry: v2-factory, v3-factory, pool-manager, v3-position-descriptor-proxy-admin and v4-position-descriptor-proxy-admin. Save them from the protocol run first (the ProxyAdmin is the admin slot of each descriptor proxy). Enter the governance address as the new owner on every call and run as the deployer, which holds all five roles after the protocol workflow. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
+    "description": "Moves the five Uniswap admin roles from the deployer to governance: v2 Factory feeToSetter, v3 Factory owner, PoolManager owner, and the owner of each position descriptor's ProxyAdmin. Every call reads the new owner from one address book entry, governance, so the receiver is entered and checked once: save it as the governance timelock or multisig on each chain and confirm it has code. Each call targets an address book entry saved from the protocol run: v2-factory, v3-factory, pool-manager, v3-position-descriptor-proxy-admin and v4-position-descriptor-proxy-admin. Read each ProxyAdmin from its descriptor proxy with cast storage <proxy> 0xb53127684a568b3173ae13b9f8a6016e243e63b6e8ee1178d6a717850b5d6103. Run as the deployer, which holds all five roles after the protocol workflow. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
     "sources": [],
     "steps": [
         {
@@ -11,7 +11,14 @@
                 "name": "v2-factory"
             },
             "signature": "setFeeToSetter(address)",
-            "payable": false
+            "payable": false,
+            "args": {
+                "arg0": {
+                    "$book": {
+                        "name": "governance"
+                    }
+                }
+            }
         },
         {
             "id": "v3-set-owner",
@@ -21,7 +28,14 @@
                 "name": "v3-factory"
             },
             "signature": "setOwner(address)",
-            "payable": false
+            "payable": false,
+            "args": {
+                "arg0": {
+                    "$book": {
+                        "name": "governance"
+                    }
+                }
+            }
         },
         {
             "id": "pool-manager-transfer-ownership",
@@ -31,7 +45,14 @@
                 "name": "pool-manager"
             },
             "signature": "transferOwnership(address)",
-            "payable": false
+            "payable": false,
+            "args": {
+                "arg0": {
+                    "$book": {
+                        "name": "governance"
+                    }
+                }
+            }
         },
         {
             "id": "v3-position-descriptor-proxy-admin-transfer-ownership",
@@ -41,7 +62,14 @@
                 "name": "v3-position-descriptor-proxy-admin"
             },
             "signature": "transferOwnership(address)",
-            "payable": false
+            "payable": false,
+            "args": {
+                "arg0": {
+                    "$book": {
+                        "name": "governance"
+                    }
+                }
+            }
         },
         {
             "id": "v4-position-descriptor-proxy-admin-transfer-ownership",
@@ -51,7 +79,14 @@
                 "name": "v4-position-descriptor-proxy-admin"
             },
             "signature": "transferOwnership(address)",
-            "payable": false
+            "payable": false,
+            "args": {
+                "arg0": {
+                    "$book": {
+                        "name": "governance"
+                    }
+                }
+            }
         }
     ],
     "requiredPlugins": [],
