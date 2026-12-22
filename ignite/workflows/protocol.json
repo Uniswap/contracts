@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "description": "Uniswap v2, v3, v4, routers, quoters, lenses from this repo. Permit2 is not deployed here: cast code 0x000000000022D473030F116dDEE9F6B43aC78BA3 first. Per chain, enter: WETH9 wherever asked; the native label on both descriptors as left-aligned bytes32 (cast format-bytes32-string ETH); the v4 PositionManager unsubscribe gas limit; the UniversalRouter spokePool (Across, else the unsupported-protocol step); the deployer as v2 feeToSetter, v3 Factory owner, PoolManager owner and both descriptor proxy owners (handover.json moves these); and the FeeCollector owner and fee token, or exclude it. The v2 Factory deploys from legacy initcode by plain CREATE as on past chains; a CREATE2 salt makes its address nonce-independent. Exclude SwapProxy if its fixed CREATE2 address has code.",
+    "description": "Uniswap v2, v3, v4, routers, quoters, lenses from this repo. Permit2 is not deployed here: cast code 0x000000000022D473030F116dDEE9F6B43aC78BA3 first. All ten WETH9 args read book entry weth9: save it per chain only, no global address; check the resolved address in review. Per chain, enter: the native label on both descriptors as left-aligned bytes32 (cast format-bytes32-string ETH); the v4 PositionManager unsubscribe gas limit; the UniversalRouter spokePool (Across, else the unsupported-protocol step); the deployer as v2 feeToSetter, v3 Factory owner, PoolManager owner and both descriptor proxy owners (handover.json moves these); and the FeeCollector owner and fee token, or exclude it. The v2 Factory deploys from legacy initcode by plain CREATE as on past chains; a CREATE2 salt makes its address nonce-independent. Exclude SwapProxy if its fixed CREATE2 address has code.",
     "sources": [
         {
             "id": "unsupported-protocol",
@@ -430,6 +430,11 @@
                         "kind": "step",
                         "stepId": "v2-factory"
                     }
+                },
+                "_WETH": {
+                    "$book": {
+                        "name": "weth9"
+                    }
                 }
             }
         },
@@ -477,6 +482,11 @@
                         "kind": "step",
                         "stepId": "v3-factory"
                     }
+                },
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
+                    }
                 }
             }
         },
@@ -502,6 +512,13 @@
                 "src/pkgs/v3-periphery/contracts/libraries/NFTDescriptor.sol:NFTDescriptor": {
                     "kind": "step",
                     "stepId": "nft-descriptor"
+                }
+            },
+            "args": {
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
+                    }
                 }
             }
         },
@@ -530,6 +547,11 @@
                         "stepId": "v3-factory"
                     }
                 },
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
+                    }
+                },
                 "_tokenDescriptor_": {
                     "$ref": {
                         "kind": "step",
@@ -549,6 +571,11 @@
                         "stepId": "v3-factory"
                     }
                 },
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
+                    }
+                },
                 "_nonfungiblePositionManager": {
                     "$ref": {
                         "kind": "step",
@@ -566,6 +593,11 @@
                     "$ref": {
                         "kind": "step",
                         "stepId": "v3-factory"
+                    }
+                },
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
                     }
                 }
             }
@@ -588,6 +620,11 @@
                     "$ref": {
                         "kind": "step",
                         "stepId": "pool-manager"
+                    }
+                },
+                "_wrappedNative": {
+                    "$book": {
+                        "name": "weth9"
                     }
                 }
             },
@@ -634,6 +671,11 @@
                     "$ref": {
                         "kind": "step",
                         "stepId": "v4-position-descriptor-proxy"
+                    }
+                },
+                "_weth9": {
+                    "$book": {
+                        "name": "weth9"
                     }
                 }
             }
@@ -758,6 +800,11 @@
                         "kind": "step",
                         "stepId": "v3-position-manager"
                     }
+                },
+                "_WETH9": {
+                    "$book": {
+                        "name": "weth9"
+                    }
                 }
             }
         },
@@ -768,6 +815,11 @@
             "args": {
                 "params": {
                     "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+                    "weth9": {
+                        "$book": {
+                            "name": "weth9"
+                        }
+                    },
                     "v2Factory": {
                         "$ref": {
                             "kind": "step",
