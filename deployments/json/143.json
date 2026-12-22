@@ -187,6 +187,15 @@
       "deploymentTxn": "0x93702c8c6bc3fd6e97363527a5062b6fb6b94f3c0a07f12894aeee0277339ff9",
       "timestamp": 1783981966000,
       "commitHash": "b08eb66"
+    },
+    "PermissionsAdapterFactory": {
+      "address": "0xf68a50479d0f6e0efcf2f071833f377cffcd8cda",
+      "proxy": false,
+      "deploymentTxn": "0x7249b852eac54b2e2642daa4f6a8239607c43181b76e902edd57b395887bbe7b",
+      "initcodeHash": "665a170e7d65cd8eee7376322f42b7f2322825f8857fefaf90b91063e07a32d3",
+      "timestamp": 1797447488000,
+      "commitHash": "9969eec",
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)"
     }
   },
   "history": [
@@ -522,6 +531,24 @@
       },
       "timestamp": 1783981966000,
       "commitHash": "b08eb66"
+    },
+    {
+      "contracts": {
+        "PermissionsAdapterFactory": {
+          "address": "0xf68a50479d0f6e0efcf2f071833f377cffcd8cda",
+          "proxy": false,
+          "deploymentTxn": "0x7249b852eac54b2e2642daa4f6a8239607c43181b76e902edd57b395887bbe7b",
+          "initcodeHash": "665a170e7d65cd8eee7376322f42b7f2322825f8857fefaf90b91063e07a32d3",
+          "input": {
+            "constructor": {
+              "poolManager": "0x188d586Ddcf52439676Ca21A244753fA19F9Ea8e"
+            }
+          }
+        }
+      },
+      "timestamp": 1797447488000,
+      "note": "v4-periphery PermissionsAdapterFactory (9969eec)",
+      "commitHash": "9969eec"
     }
   ]
 }
