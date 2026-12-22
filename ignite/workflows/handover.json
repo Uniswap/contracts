@@ -1,103 +1,14 @@
 {
     "schemaVersion": 1,
-    "description": "Exclude the first five steps: they only name existing contracts and fail validation if left in. Resolve each call target to the chain's deployed contract (v2 Factory, v3 Factory, PoolManager, and each descriptor proxy's ProxyAdmin from its admin slot) and enter the governance address as the new owner on every call. Sign v2-set-fee-to-setter from 0x2179a60856E37dfeAacA0ab043B931fE224b27B6 (the feeToSetter fixed by the protocol workflow) and the other calls from the deployer entered as their owner. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
-    "sources": [
-        {
-            "id": "v2-factory",
-            "origin": "repo",
-            "repo": {
-                "url": "https://github.com/Uniswap/contracts",
-                "commit": "036160f74ad4477ae958772ee4b460d1e683a365"
-            },
-            "frameworkId": "foundry",
-            "sourcePath": "src/pkgs/v2-core/contracts/UniswapV2Factory.sol",
-            "contractName": "UniswapV2Factory",
-            "artifactPath": "out/UniswapV2Factory.sol/UniswapV2Factory.json",
-            "artifactHash": "2381ef8a60305f3b023bcf07ad9570632d9ee654c3f051d4115d7b1b78ed083c"
-        },
-        {
-            "id": "v3-factory",
-            "origin": "repo",
-            "repo": {
-                "url": "https://github.com/Uniswap/contracts",
-                "commit": "036160f74ad4477ae958772ee4b460d1e683a365"
-            },
-            "frameworkId": "foundry",
-            "sourcePath": "src/pkgs/v3-core/contracts/UniswapV3Factory.sol",
-            "contractName": "UniswapV3Factory",
-            "artifactPath": "out/UniswapV3Factory.sol/UniswapV3Factory.json",
-            "artifactHash": "8c0292add594e739493646f724e3a1b018d3724653c93922854e48d7ec0b896a"
-        },
-        {
-            "id": "pool-manager",
-            "origin": "repo",
-            "repo": {
-                "url": "https://github.com/Uniswap/contracts",
-                "commit": "036160f74ad4477ae958772ee4b460d1e683a365"
-            },
-            "frameworkId": "foundry",
-            "sourcePath": "src/pkgs/v4-core/src/PoolManager.sol",
-            "contractName": "PoolManager",
-            "artifactPath": "out/PoolManager.sol/PoolManager.json",
-            "artifactHash": "e32cdfd1ce5b377a57e849fbf08d33ecdd1278a9dec86ce1dfc78d4816d1d08f"
-        },
-        {
-            "id": "proxy-admin",
-            "origin": "contract-type",
-            "contractName": "ProxyAdmin",
-            "pluginId": "oz-transparent",
-            "artifactKey": "admin",
-            "versionLabel": "OpenZeppelin Contracts 5.3.0",
-            "contentHash": "dd218bb84e3757fde39c5e0c2471a814059b19f8a5da8f1fa366a4b1c32c2eb4"
-        }
-    ],
+    "description": "Moves the five Uniswap admin roles from the deployer to governance: v2 Factory feeToSetter, v3 Factory owner, PoolManager owner, and the owner of each position descriptor's ProxyAdmin. Each call targets an address book entry: v2-factory, v3-factory, pool-manager, v3-position-descriptor-proxy-admin and v4-position-descriptor-proxy-admin. Save them from the protocol run first (the ProxyAdmin is the admin slot of each descriptor proxy). Enter the governance address as the new owner on every call and run as the deployer, which holds all five roles after the protocol workflow. Transfers are single step and irreversible: afterwards check feeToSetter() and owner() on all five contracts return governance and that the deployer owns nothing.",
+    "sources": [],
     "steps": [
-        {
-            "id": "v2-factory",
-            "kind": "deploy",
-            "contractId": "v2-factory",
-            "args": {
-                "excludeThisStep": "resolve the existing contract instead"
-            }
-        },
-        {
-            "id": "v3-factory",
-            "kind": "deploy",
-            "contractId": "v3-factory",
-            "args": {
-                "excludeThisStep": "resolve the existing contract instead"
-            }
-        },
-        {
-            "id": "pool-manager",
-            "kind": "deploy",
-            "contractId": "pool-manager",
-            "args": {
-                "excludeThisStep": "resolve the existing contract instead"
-            }
-        },
-        {
-            "id": "v3-position-descriptor-proxy-admin",
-            "kind": "deploy",
-            "contractId": "proxy-admin",
-            "args": {
-                "excludeThisStep": "resolve the existing contract instead"
-            }
-        },
-        {
-            "id": "v4-position-descriptor-proxy-admin",
-            "kind": "deploy",
-            "contractId": "proxy-admin",
-            "args": {
-                "excludeThisStep": "resolve the existing contract instead"
-            }
-        },
         {
             "id": "v2-set-fee-to-setter",
             "kind": "call",
             "target": {
-                "kind": "step",
-                "stepId": "v2-factory"
+                "kind": "book",
+                "name": "v2-factory"
             },
             "signature": "setFeeToSetter(address)",
             "payable": false
@@ -106,8 +17,8 @@
             "id": "v3-set-owner",
             "kind": "call",
             "target": {
-                "kind": "step",
-                "stepId": "v3-factory"
+                "kind": "book",
+                "name": "v3-factory"
             },
             "signature": "setOwner(address)",
             "payable": false
@@ -116,8 +27,8 @@
             "id": "pool-manager-transfer-ownership",
             "kind": "call",
             "target": {
-                "kind": "step",
-                "stepId": "pool-manager"
+                "kind": "book",
+                "name": "pool-manager"
             },
             "signature": "transferOwnership(address)",
             "payable": false
@@ -126,8 +37,8 @@
             "id": "v3-position-descriptor-proxy-admin-transfer-ownership",
             "kind": "call",
             "target": {
-                "kind": "step",
-                "stepId": "v3-position-descriptor-proxy-admin"
+                "kind": "book",
+                "name": "v3-position-descriptor-proxy-admin"
             },
             "signature": "transferOwnership(address)",
             "payable": false
@@ -136,23 +47,14 @@
             "id": "v4-position-descriptor-proxy-admin-transfer-ownership",
             "kind": "call",
             "target": {
-                "kind": "step",
-                "stepId": "v4-position-descriptor-proxy-admin"
+                "kind": "book",
+                "name": "v4-position-descriptor-proxy-admin"
             },
             "signature": "transferOwnership(address)",
             "payable": false
         }
     ],
-    "requiredPlugins": [
-        {
-            "id": "foundry",
-            "version": "1.0.0"
-        },
-        {
-            "id": "oz-transparent",
-            "version": "0.1.0"
-        }
-    ],
+    "requiredPlugins": [],
     "outputs": {
         "hooks": []
     }
